@@ -1,5 +1,15 @@
 [
   {
+    "name": "Alice",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/alice",
+    "acres": "3.80 acres",
+    "elevation": "6037 feet",
+    "county": "Chelan",
+    "location_lat": "47.647503",
+    "location_lon": "-120.917521",
+    "plants": []
+  },
+  {
     "name": "Airplane",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/airplane",
     "acres": "9.40 acres",
@@ -17,16 +27,6 @@
     "county": "Chelan",
     "location_lat": "48.506692",
     "location_lon": "-120.757152",
-    "plants": []
-  },
-  {
-    "name": "Alice",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/alice",
-    "acres": "3.80 acres",
-    "elevation": "6037 feet",
-    "county": "Chelan",
-    "location_lat": "47.647503",
-    "location_lon": "-120.917521",
     "plants": []
   },
   {
@@ -60,16 +60,6 @@
     "plants": []
   },
   {
-    "name": "Battalion",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/battalion",
-    "acres": "6.40 acres",
-    "elevation": "5350 feet",
-    "county": "Chelan",
-    "location_lat": "48.345756",
-    "location_lon": "-120.787952",
-    "plants": []
-  },
-  {
     "name": "Bannock - Upper",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bannock-upper",
     "acres": "11.80 acres",
@@ -80,6 +70,16 @@
     "plants": []
   },
   {
+    "name": "Battalion",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/battalion",
+    "acres": "6.40 acres",
+    "elevation": "5350 feet",
+    "county": "Chelan",
+    "location_lat": "48.345756",
+    "location_lon": "-120.787952",
+    "plants": []
+  },
+  {
     "name": "Blue",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/blue",
     "acres": "14.40 acres",
@@ -87,16 +87,6 @@
     "county": "Chelan",
     "location_lat": "48.5059",
     "location_lon": "-120.670502",
-    "plants": []
-  },
-  {
-    "name": "Brigham",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/brigham",
-    "acres": "3.40 acres",
-    "elevation": "5832 feet",
-    "county": "Chelan",
-    "location_lat": "47.670106",
-    "location_lon": "-120.921084",
     "plants": []
   },
   {
@@ -120,6 +110,16 @@
     "plants": []
   },
   {
+    "name": "Brigham",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/brigham",
+    "acres": "3.40 acres",
+    "elevation": "5832 feet",
+    "county": "Chelan",
+    "location_lat": "47.670106",
+    "location_lon": "-120.921084",
+    "plants": []
+  },
+  {
     "name": "C&E Pot",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/ce-pot",
     "acres": "2.20 acres",
@@ -127,16 +127,6 @@
     "county": "Chelan",
     "location_lat": "47.723779",
     "location_lon": "-120.896029",
-    "plants": []
-  },
-  {
-    "name": "Canaan",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/canaan",
-    "acres": "1.80 acres",
-    "elevation": "5915 feet",
-    "county": "Chelan",
-    "location_lat": "47.815032",
-    "location_lon": "-120.943411",
     "plants": []
   },
   {
@@ -157,6 +147,16 @@
     "county": "Chelan",
     "location_lat": "47.539571",
     "location_lon": "-120.864283",
+    "plants": []
+  },
+  {
+    "name": "Canaan",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/canaan",
+    "acres": "1.80 acres",
+    "elevation": "5915 feet",
+    "county": "Chelan",
+    "location_lat": "47.815032",
+    "location_lon": "-120.943411",
     "plants": []
   },
   {
@@ -220,16 +220,6 @@
     "plants": []
   },
   {
-    "name": "Clara",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/clara",
-    "acres": "1.60 acres",
-    "elevation": "5475 feet",
-    "county": "Chelan",
-    "location_lat": "47.295939",
-    "location_lon": "-120.417157",
-    "plants": []
-  },
-  {
     "name": "Clear",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/clear",
     "acres": "3.40 acres",
@@ -237,6 +227,16 @@
     "county": "Chelan",
     "location_lat": "47.636475",
     "location_lon": "-121.121927",
+    "plants": []
+  },
+  {
+    "name": "Clara",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/clara",
+    "acres": "1.60 acres",
+    "elevation": "5475 feet",
+    "county": "Chelan",
+    "location_lat": "47.295939",
+    "location_lon": "-120.417157",
     "plants": []
   },
   {
@@ -340,16 +340,6 @@
     "plants": []
   },
   {
-    "name": "Dole - Lower",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/dole-lower",
-    "acres": "5.00 acres",
-    "elevation": "6146 feet",
-    "county": "Chelan",
-    "location_lat": "48.175026",
-    "location_lon": "-120.733327",
-    "plants": []
-  },
-  {
     "name": "Dole - Middle",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/dole-middle",
     "acres": "6.10 acres",
@@ -360,13 +350,13 @@
     "plants": []
   },
   {
-    "name": "Doubtful",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/doubtful",
-    "acres": "29.90 acres",
-    "elevation": "5390 feet",
+    "name": "Dole - Lower",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/dole-lower",
+    "acres": "5.00 acres",
+    "elevation": "6146 feet",
     "county": "Chelan",
-    "location_lat": "48.473985",
-    "location_lon": "-121.047633",
+    "location_lat": "48.175026",
+    "location_lon": "-120.733327",
     "plants": []
   },
   {
@@ -377,6 +367,16 @@
     "county": "Chelan",
     "location_lat": "47.735099",
     "location_lon": "-120.890492",
+    "plants": []
+  },
+  {
+    "name": "Doubtful",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/doubtful",
+    "acres": "29.90 acres",
+    "elevation": "5390 feet",
+    "county": "Chelan",
+    "location_lat": "48.473985",
+    "location_lon": "-121.047633",
     "plants": []
   },
   {
@@ -397,16 +397,6 @@
     "county": "Chelan",
     "location_lat": "47.657063",
     "location_lon": "-120.912157",
-    "plants": []
-  },
-  {
-    "name": "Eightmile",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/eightmile",
-    "acres": "63.00 acres",
-    "elevation": "4645 feet",
-    "county": "Chelan",
-    "location_lat": "47.520336",
-    "location_lon": "-120.865256",
     "plants": []
   },
   {
@@ -527,6 +517,16 @@
     "county": "Chelan",
     "location_lat": "47.842054",
     "location_lon": "-121.12579",
+    "plants": []
+  },
+  {
+    "name": "Eightmile",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/eightmile",
+    "acres": "63.00 acres",
+    "elevation": "4645 feet",
+    "county": "Chelan",
+    "location_lat": "47.520336",
+    "location_lon": "-120.865256",
     "plants": []
   },
   {
@@ -700,16 +700,6 @@
     "plants": []
   },
   {
-    "name": "Julius",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/julius",
-    "acres": "13.30 acres",
-    "elevation": "5194 feet",
-    "county": "Chelan",
-    "location_lat": "47.736458",
-    "location_lon": "-120.876191",
-    "plants": []
-  },
-  {
     "name": "Jove",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/jove",
     "acres": "0.70 acres",
@@ -717,6 +707,16 @@
     "county": "Chelan",
     "location_lat": "47.82463",
     "location_lon": "-121.067567",
+    "plants": []
+  },
+  {
+    "name": "Julius",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/julius",
+    "acres": "13.30 acres",
+    "elevation": "5194 feet",
+    "county": "Chelan",
+    "location_lat": "47.736458",
+    "location_lon": "-120.876191",
     "plants": []
   },
   {
@@ -740,16 +740,6 @@
     "plants": []
   },
   {
-    "name": "Knox",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/knox",
-    "acres": "4.80 acres",
-    "elevation": "6232 feet",
-    "county": "Chelan",
-    "location_lat": "47.693176",
-    "location_lon": "-120.88936",
-    "plants": []
-  },
-  {
     "name": "Klonaqua - Upper",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/klonaqua-upper",
     "acres": "65.20 acres",
@@ -760,13 +750,13 @@
     "plants": []
   },
   {
-    "name": "Lake Creek Pond",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lake-creek-pond",
-    "acres": "0.80 acres",
-    "elevation": "4344 feet",
+    "name": "Knox",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/knox",
+    "acres": "4.80 acres",
+    "elevation": "6232 feet",
     "county": "Chelan",
-    "location_lat": "47.86906",
-    "location_lon": "-121.136842",
+    "location_lat": "47.693176",
+    "location_lon": "-120.88936",
     "plants": []
   },
   {
@@ -780,13 +770,13 @@
     "plants": []
   },
   {
-    "name": "Leonard - Lower",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/leonard-lower",
-    "acres": "1.90 acres",
-    "elevation": "6188 feet",
+    "name": "Lake Creek Pond",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lake-creek-pond",
+    "acres": "0.80 acres",
+    "elevation": "4344 feet",
     "county": "Chelan",
-    "location_lat": "47.533667",
-    "location_lon": "-120.929682",
+    "location_lat": "47.86906",
+    "location_lon": "-121.136842",
     "plants": []
   },
   {
@@ -800,13 +790,13 @@
     "plants": []
   },
   {
-    "name": "Leonard - Upper",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/leonard-upper",
-    "acres": "1.30 acres",
-    "elevation": "6909 feet",
+    "name": "Leonard - Lower",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/leonard-lower",
+    "acres": "1.90 acres",
+    "elevation": "6188 feet",
     "county": "Chelan",
-    "location_lat": "47.528915",
-    "location_lon": "-120.924345",
+    "location_lat": "47.533667",
+    "location_lon": "-120.929682",
     "plants": []
   },
   {
@@ -817,6 +807,16 @@
     "county": "Chelan",
     "location_lat": "47.792343",
     "location_lon": "-121.076817",
+    "plants": []
+  },
+  {
+    "name": "Leonard - Upper",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/leonard-upper",
+    "acres": "1.30 acres",
+    "elevation": "6909 feet",
+    "county": "Chelan",
+    "location_lat": "47.528915",
+    "location_lon": "-120.924345",
     "plants": []
   },
   {
@@ -970,16 +970,6 @@
     "plants": []
   },
   {
-    "name": "MM-11",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mm-11",
-    "acres": "3.30 acres",
-    "elevation": "6480 feet",
-    "county": "Chelan",
-    "location_lat": "48.40425",
-    "location_lon": "-120.752947",
-    "plants": []
-  },
-  {
     "name": "MR-11",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mr-11",
     "acres": "2.80 acres",
@@ -1000,16 +990,6 @@
     "plants": []
   },
   {
-    "name": "Myrtle",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/myrtle",
-    "acres": "18.00 acres",
-    "elevation": "3768 feet",
-    "county": "Chelan",
-    "location_lat": "48.055545",
-    "location_lon": "-120.703582",
-    "plants": []
-  },
-  {
     "name": "Phoebe",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/phoebe",
     "acres": "11.70 acres",
@@ -1017,6 +997,16 @@
     "county": "Chelan",
     "location_lat": "47.600508",
     "location_lon": "-121.105906",
+    "plants": []
+  },
+  {
+    "name": "Myrtle",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/myrtle",
+    "acres": "18.00 acres",
+    "elevation": "3768 feet",
+    "county": "Chelan",
+    "location_lat": "48.055545",
+    "location_lon": "-120.703582",
     "plants": []
   },
   {
@@ -1040,16 +1030,6 @@
     "plants": []
   },
   {
-    "name": "Rainbow - Upper South",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rainbow-upper-south",
-    "acres": "3.30 acres",
-    "elevation": "5868 feet",
-    "county": "Chelan",
-    "location_lat": "48.40102",
-    "location_lon": "-120.747592",
-    "plants": []
-  },
-  {
     "name": "Rainbow - Lower",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rainbow-lower",
     "acres": "14.60 acres",
@@ -1057,6 +1037,16 @@
     "county": "Chelan",
     "location_lat": "48.402384",
     "location_lon": "-120.739547",
+    "plants": []
+  },
+  {
+    "name": "Rainbow - Upper South",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rainbow-upper-south",
+    "acres": "3.30 acres",
+    "elevation": "5868 feet",
+    "county": "Chelan",
+    "location_lat": "48.40102",
+    "location_lon": "-120.747592",
     "plants": []
   },
   {
@@ -1070,16 +1060,6 @@
     "plants": []
   },
   {
-    "name": "Rettebdel",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rettebdel",
-    "acres": "1.00 acres",
-    "elevation": "5164 feet",
-    "county": "Chelan",
-    "location_lat": "47.64223",
-    "location_lon": "-121.093042",
-    "plants": []
-  },
-  {
     "name": "Rat Creek Pond",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rat-creek-pond",
     "acres": "0.40 acres",
@@ -1087,6 +1067,16 @@
     "county": "Chelan",
     "location_lat": "47.514582",
     "location_lon": "-120.76717",
+    "plants": []
+  },
+  {
+    "name": "Rettebdel",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rettebdel",
+    "acres": "1.00 acres",
+    "elevation": "5164 feet",
+    "county": "Chelan",
+    "location_lat": "47.64223",
+    "location_lon": "-121.093042",
     "plants": []
   },
   {
@@ -1117,6 +1107,16 @@
     "county": "Chelan",
     "location_lat": "47.961356",
     "location_lon": "-121.152994",
+    "plants": []
+  },
+  {
+    "name": "MM-11",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mm-11",
+    "acres": "3.30 acres",
+    "elevation": "6480 feet",
+    "county": "Chelan",
+    "location_lat": "48.40425",
+    "location_lon": "-120.752947",
     "plants": []
   },
   {
@@ -1230,16 +1230,6 @@
     "plants": []
   },
   {
-    "name": "Swimming Deer",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/swimming-deer",
-    "acres": "2.10 acres",
-    "elevation": "4909 feet",
-    "county": "Chelan",
-    "location_lat": "47.710452",
-    "location_lon": "-121.062027",
-    "plants": []
-  },
-  {
     "name": "Theseus",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/theseus",
     "acres": "27.40 acres",
@@ -1247,6 +1237,16 @@
     "county": "Chelan",
     "location_lat": "47.848406",
     "location_lon": "-121.031554",
+    "plants": []
+  },
+  {
+    "name": "Swimming Deer",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/swimming-deer",
+    "acres": "2.10 acres",
+    "elevation": "4909 feet",
+    "county": "Chelan",
+    "location_lat": "47.710452",
+    "location_lon": "-121.062027",
     "plants": []
   },
   {
@@ -1320,16 +1320,6 @@
     "plants": []
   },
   {
-    "name": "Turquoise",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/turquoise",
-    "acres": "19.00 acres",
-    "elevation": "5469 feet",
-    "county": "Chelan",
-    "location_lat": "47.616711",
-    "location_lon": "-121.050079",
-    "plants": []
-  },
-  {
     "name": "Two Little - S'Most",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/two-little-smost",
     "acres": "2.40 acres",
@@ -1337,6 +1327,16 @@
     "county": "Chelan",
     "location_lat": "47.932713",
     "location_lon": "-120.623264",
+    "plants": []
+  },
+  {
+    "name": "Turquoise",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/turquoise",
+    "acres": "19.00 acres",
+    "elevation": "5469 feet",
+    "county": "Chelan",
+    "location_lat": "47.616711",
+    "location_lon": "-121.050079",
     "plants": []
   },
   {
@@ -1400,16 +1400,6 @@
     "plants": []
   },
   {
-    "name": "Wolverine Lake",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/wolverine-lake",
-    "acres": "8.50 acres",
-    "elevation": "5045 feet",
-    "county": "Chelan",
-    "location_lat": "47.650614",
-    "location_lon": "-121.112593",
-    "plants": []
-  },
-  {
     "name": "Deer 1",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/deer-1-clallam",
     "acres": "8.50 acres",
@@ -1417,6 +1407,16 @@
     "county": "Clallam",
     "location_lat": "47.926653",
     "location_lon": "-123.823782",
+    "plants": []
+  },
+  {
+    "name": "Wolverine Lake",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/wolverine-lake",
+    "acres": "8.50 acres",
+    "elevation": "5045 feet",
+    "county": "Chelan",
+    "location_lat": "47.650614",
+    "location_lon": "-121.112593",
     "plants": []
   },
   {
@@ -1450,16 +1450,6 @@
     "plants": []
   },
   {
-    "name": "Lakeview Peak",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lakeview-peak",
-    "acres": "2.60 acres",
-    "elevation": "2908 feet",
-    "county": "Cowlitz",
-    "location_lat": "46.064919",
-    "location_lon": "-122.396212",
-    "plants": []
-  },
-  {
     "name": "Discovery",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/discovery",
     "acres": "1.40 acres",
@@ -1467,6 +1457,16 @@
     "county": "Grays Harbor",
     "location_lat": "47.513022",
     "location_lon": "-123.567563",
+    "plants": []
+  },
+  {
+    "name": "Lakeview Peak",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lakeview-peak",
+    "acres": "2.60 acres",
+    "elevation": "2908 feet",
+    "county": "Cowlitz",
+    "location_lat": "46.064919",
+    "location_lon": "-122.396212",
     "plants": []
   },
   {
@@ -1530,16 +1530,6 @@
     "plants": []
   },
   {
-    "name": "Jupiter 4 (Highest)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/jupiter-4-highest",
-    "acres": "3.10 acres",
-    "elevation": "3948 feet",
-    "county": "Jefferson",
-    "location_lat": "47.710454",
-    "location_lon": "-123.047882",
-    "plants": []
-  },
-  {
     "name": "Jupiter 3",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/jupiter-3",
     "acres": "7.30 acres",
@@ -1547,6 +1537,16 @@
     "county": "Jefferson",
     "location_lat": "47.714733",
     "location_lon": "-123.050242",
+    "plants": []
+  },
+  {
+    "name": "Jupiter 4 (Highest)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/jupiter-4-highest",
+    "acres": "3.10 acres",
+    "elevation": "3948 feet",
+    "county": "Jefferson",
+    "location_lat": "47.710454",
+    "location_lon": "-123.047882",
     "plants": []
   },
   {
@@ -1630,16 +1630,6 @@
     "plants": []
   },
   {
-    "name": "Bench",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bench",
-    "acres": "2.90 acres",
-    "elevation": "4185 feet",
-    "county": "King",
-    "location_lat": "47.656379",
-    "location_lon": "-121.501307",
-    "plants": []
-  },
-  {
     "name": "Bengston",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bengston",
     "acres": "2.80 acres",
@@ -1647,6 +1637,16 @@
     "county": "King",
     "location_lat": "47.762853",
     "location_lon": "-121.747788",
+    "plants": []
+  },
+  {
+    "name": "Bench",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bench",
+    "acres": "2.90 acres",
+    "elevation": "4185 feet",
+    "county": "King",
+    "location_lat": "47.656379",
+    "location_lon": "-121.501307",
     "plants": []
   },
   {
@@ -1880,6 +1880,16 @@
     "plants": []
   },
   {
+    "name": "Copper Pothole - East",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/copper-pothole-east",
+    "acres": "1.40 acres",
+    "elevation": "4428 feet",
+    "county": "King",
+    "location_lat": "47.597421",
+    "location_lon": "-121.326481",
+    "plants": []
+  },
+  {
     "name": "Cougar (King County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/cougar-king",
     "acres": "18.50 acres",
@@ -1910,16 +1920,6 @@
     "plants": []
   },
   {
-    "name": "Crosby",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/crosby",
-    "acres": "1.40 acres",
-    "elevation": "4513 feet",
-    "county": "King",
-    "location_lat": "47.722627",
-    "location_lon": "-121.497075",
-    "plants": []
-  },
-  {
     "name": "Crawford",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/crawford",
     "acres": "14.40 acres",
@@ -1927,6 +1927,16 @@
     "county": "King",
     "location_lat": "47.549571",
     "location_lon": "-121.301521",
+    "plants": []
+  },
+  {
+    "name": "Crosby",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/crosby",
+    "acres": "1.40 acres",
+    "elevation": "4513 feet",
+    "county": "King",
+    "location_lat": "47.722627",
+    "location_lon": "-121.497075",
     "plants": []
   },
   {
@@ -1960,43 +1970,13 @@
     "plants": []
   },
   {
-    "name": "Delta",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/delta",
-    "acres": "45.60 acres",
-    "elevation": "3235 feet",
+    "name": "Deer",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/deer",
+    "acres": "40.10 acres",
+    "elevation": "3587 feet",
     "county": "King",
-    "location_lat": "47.591733",
-    "location_lon": "-121.310016",
-    "plants": []
-  },
-  {
-    "name": "Copper Pothole - East",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/copper-pothole-east",
-    "acres": "1.40 acres",
-    "elevation": "4428 feet",
-    "county": "King",
-    "location_lat": "47.597421",
-    "location_lon": "-121.326481",
-    "plants": []
-  },
-  {
-    "name": "Denny",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/denny",
-    "acres": "13.70 acres",
-    "elevation": "4384 feet",
-    "county": "King",
-    "location_lat": "47.422423",
-    "location_lon": "-121.471401",
-    "plants": []
-  },
-  {
-    "name": "Dorothy Lake",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/dorothy-lake",
-    "acres": "260.90 acres",
-    "elevation": "3062 feet",
-    "county": "King",
-    "location_lat": "47.579806",
-    "location_lon": "-121.38593",
+    "location_lat": "47.57087",
+    "location_lon": "-121.400585",
     "plants": []
   },
   {
@@ -2010,13 +1990,23 @@
     "plants": []
   },
   {
-    "name": "Deer",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/deer",
-    "acres": "40.10 acres",
-    "elevation": "3587 feet",
+    "name": "Delta",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/delta",
+    "acres": "45.60 acres",
+    "elevation": "3235 feet",
     "county": "King",
-    "location_lat": "47.57087",
-    "location_lon": "-121.400585",
+    "location_lat": "47.591733",
+    "location_lon": "-121.310016",
+    "plants": []
+  },
+  {
+    "name": "Denny",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/denny",
+    "acres": "13.70 acres",
+    "elevation": "4384 feet",
+    "county": "King",
+    "location_lat": "47.422423",
+    "location_lon": "-121.471401",
     "plants": []
   },
   {
@@ -2027,6 +2017,16 @@
     "county": "King",
     "location_lat": "47.600017",
     "location_lon": "-121.436794",
+    "plants": []
+  },
+  {
+    "name": "Dorothy Lake",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/dorothy-lake",
+    "acres": "260.90 acres",
+    "elevation": "3062 feet",
+    "county": "King",
+    "location_lat": "47.579806",
+    "location_lon": "-121.38593",
     "plants": []
   },
   {
@@ -2070,16 +2070,6 @@
     "plants": []
   },
   {
-    "name": "Fisher Lake",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/fisher-lake",
-    "acres": "56.40 acres",
-    "elevation": "4767 feet",
-    "county": "King",
-    "location_lat": "47.638719",
-    "location_lon": "-121.219739",
-    "plants": []
-  },
-  {
     "name": "Francis",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/francis",
     "acres": "36.90 acres",
@@ -2090,13 +2080,13 @@
     "plants": []
   },
   {
-    "name": "Glacier Lake (King County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/glacier-lake",
-    "acres": "50.20 acres",
-    "elevation": "4810 feet",
+    "name": "Fisher Lake",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/fisher-lake",
+    "acres": "56.40 acres",
+    "elevation": "4767 feet",
     "county": "King",
-    "location_lat": "47.657111",
-    "location_lon": "-121.144188",
+    "location_lat": "47.638719",
+    "location_lon": "-121.219739",
     "plants": []
   },
   {
@@ -2107,6 +2097,16 @@
     "county": "King",
     "location_lat": "47.554997",
     "location_lon": "-121.478371",
+    "plants": []
+  },
+  {
+    "name": "Glacier Lake (King County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/glacier-lake",
+    "acres": "50.20 acres",
+    "elevation": "4810 feet",
+    "county": "King",
+    "location_lat": "47.657111",
+    "location_lon": "-121.144188",
     "plants": []
   },
   {
@@ -2140,6 +2140,16 @@
     "plants": []
   },
   {
+    "name": "Grace (1)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/grace-1",
+    "acres": "1.40 acres",
+    "elevation": "4508 feet",
+    "county": "King",
+    "location_lat": "47.74068",
+    "location_lon": "-121.109842",
+    "plants": []
+  },
+  {
     "name": "Grace (3)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/grace-3",
     "acres": "0.50 acres",
@@ -2160,13 +2170,13 @@
     "plants": []
   },
   {
-    "name": "Grace (1)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/grace-1",
-    "acres": "1.40 acres",
-    "elevation": "4508 feet",
+    "name": "Granite - Lower",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/granite-lower",
+    "acres": "9.00 acres",
+    "elevation": "2944 feet",
     "county": "King",
-    "location_lat": "47.74068",
-    "location_lon": "-121.109842",
+    "location_lat": "47.455126",
+    "location_lon": "-121.615534",
     "plants": []
   },
   {
@@ -2177,16 +2187,6 @@
     "county": "King",
     "location_lat": "47.450991",
     "location_lon": "-121.610749",
-    "plants": []
-  },
-  {
-    "name": "Granite - Lower",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/granite-lower",
-    "acres": "9.00 acres",
-    "elevation": "2944 feet",
-    "county": "King",
-    "location_lat": "47.455126",
-    "location_lon": "-121.615534",
     "plants": []
   },
   {
@@ -2220,6 +2220,16 @@
     "plants": []
   },
   {
+    "name": "Gus - Little",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/gus-little",
+    "acres": "3.10 acres",
+    "elevation": "4154 feet",
+    "county": "King",
+    "location_lat": "47.569968",
+    "location_lon": "-121.347904",
+    "plants": []
+  },
+  {
     "name": "Hamada",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hamada",
     "acres": "0.80 acres",
@@ -2240,13 +2250,13 @@
     "plants": []
   },
   {
-    "name": "Gus - Little",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/gus-little",
-    "acres": "3.10 acres",
-    "elevation": "4154 feet",
+    "name": "Hardscrabble - Lower",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hardscrabble-lower",
+    "acres": "10.40 acres",
+    "elevation": "4063 feet",
     "county": "King",
-    "location_lat": "47.569968",
-    "location_lon": "-121.347904",
+    "location_lat": "47.527074",
+    "location_lon": "-121.351076",
     "plants": []
   },
   {
@@ -2257,16 +2267,6 @@
     "county": "King",
     "location_lat": "47.531792",
     "location_lon": "-121.341529",
-    "plants": []
-  },
-  {
-    "name": "Hardscrabble - Lower",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hardscrabble-lower",
-    "acres": "10.40 acres",
-    "elevation": "4063 feet",
-    "county": "King",
-    "location_lat": "47.527074",
-    "location_lon": "-121.351076",
     "plants": []
   },
   {
@@ -2287,16 +2287,6 @@
     "county": "King",
     "location_lat": "47.377324",
     "location_lon": "-121.588464",
-    "plants": []
-  },
-  {
-    "name": "Hester Lake",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hester-lake",
-    "acres": "64.80 acres",
-    "elevation": "3890 feet",
-    "county": "King",
-    "location_lat": "47.508764",
-    "location_lon": "-121.393627",
     "plants": []
   },
   {
@@ -2330,6 +2320,16 @@
     "plants": []
   },
   {
+    "name": "Hester Lake",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hester-lake",
+    "acres": "64.80 acres",
+    "elevation": "3890 feet",
+    "county": "King",
+    "location_lat": "47.508764",
+    "location_lon": "-121.393627",
+    "plants": []
+  },
+  {
     "name": "Hi-Low",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hi-low",
     "acres": "4.90 acres",
@@ -2350,16 +2350,6 @@
     "plants": []
   },
   {
-    "name": "Honey",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/honey",
-    "acres": "9.50 acres",
-    "elevation": "3244 feet",
-    "county": "King",
-    "location_lat": "47.591061",
-    "location_lon": "-121.567675",
-    "plants": []
-  },
-  {
     "name": "Horseshoe (King County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/horseshoe-king",
     "acres": "8.50 acres",
@@ -2367,6 +2357,16 @@
     "county": "King",
     "location_lat": "47.503778",
     "location_lon": "-121.502338",
+    "plants": []
+  },
+  {
+    "name": "Honey",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/honey",
+    "acres": "9.50 acres",
+    "elevation": "3244 feet",
+    "county": "King",
+    "location_lat": "47.591061",
+    "location_lon": "-121.567675",
     "plants": []
   },
   {
@@ -2390,16 +2390,6 @@
     "plants": []
   },
   {
-    "name": "Ilswoot",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/ilswoot",
-    "acres": "43.50 acres",
-    "elevation": "4595 feet",
-    "county": "King",
-    "location_lat": "47.584657",
-    "location_lon": "-121.251749",
-    "plants": []
-  },
-  {
     "name": "Iceberg (King County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/iceberg-king",
     "acres": "17.20 acres",
@@ -2407,6 +2397,16 @@
     "county": "King",
     "location_lat": "47.500735",
     "location_lon": "-121.305991",
+    "plants": []
+  },
+  {
+    "name": "Ilswoot",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/ilswoot",
+    "acres": "43.50 acres",
+    "elevation": "4595 feet",
+    "county": "King",
+    "location_lat": "47.584657",
+    "location_lon": "-121.251749",
     "plants": []
   },
   {
@@ -2420,16 +2420,6 @@
     "plants": []
   },
   {
-    "name": "Jade",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/jade",
-    "acres": "3.80 acres",
-    "elevation": "4614 feet",
-    "county": "King",
-    "location_lat": "47.584823",
-    "location_lon": "-121.257818",
-    "plants": []
-  },
-  {
     "name": "Island",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/island",
     "acres": "17.00 acres",
@@ -2437,6 +2427,16 @@
     "county": "King",
     "location_lat": "47.420794",
     "location_lon": "-121.538069",
+    "plants": []
+  },
+  {
+    "name": "Jade",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/jade",
+    "acres": "3.80 acres",
+    "elevation": "4614 feet",
+    "county": "King",
+    "location_lat": "47.584823",
+    "location_lon": "-121.257818",
     "plants": []
   },
   {
@@ -2510,16 +2510,6 @@
     "plants": []
   },
   {
-    "name": "Kaleetan",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/kaleetan",
-    "acres": "41.60 acres",
-    "elevation": "3864 feet",
-    "county": "King",
-    "location_lat": "47.466207",
-    "location_lon": "-121.494398",
-    "plants": []
-  },
-  {
     "name": "June",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/june",
     "acres": "2.80 acres",
@@ -2527,6 +2517,16 @@
     "county": "King",
     "location_lat": "47.629951",
     "location_lon": "-121.23091",
+    "plants": []
+  },
+  {
+    "name": "Kaleetan",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/kaleetan",
+    "acres": "41.60 acres",
+    "elevation": "3864 feet",
+    "county": "King",
+    "location_lat": "47.466207",
+    "location_lon": "-121.494398",
     "plants": []
   },
   {
@@ -2550,6 +2550,16 @@
     "plants": []
   },
   {
+    "name": "Lennox",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lennox",
+    "acres": "1.70 acres",
+    "elevation": "4703 feet",
+    "county": "King",
+    "location_lat": "47.633162",
+    "location_lon": "-121.478652",
+    "plants": []
+  },
+  {
     "name": "La Bohn 3",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/la-bohn-3",
     "acres": "17.40 acres",
@@ -2567,16 +2577,6 @@
     "county": "King",
     "location_lat": "47.544619",
     "location_lon": "-121.406028",
-    "plants": []
-  },
-  {
-    "name": "Lennox",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lennox",
-    "acres": "1.70 acres",
-    "elevation": "4703 feet",
-    "county": "King",
-    "location_lat": "47.633162",
-    "location_lon": "-121.478652",
     "plants": []
   },
   {
@@ -2720,16 +2720,6 @@
     "plants": []
   },
   {
-    "name": "Marmot Lake",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/marmot-lake",
-    "acres": "128.00 acres",
-    "elevation": "4935 feet",
-    "county": "King",
-    "location_lat": "47.612094",
-    "location_lon": "-121.188206",
-    "plants": []
-  },
-  {
     "name": "Maloney Meadow",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/maloney-meadow",
     "acres": "2.70 acres",
@@ -2737,6 +2727,16 @@
     "county": "King",
     "location_lat": "47.666687",
     "location_lon": "-121.335042",
+    "plants": []
+  },
+  {
+    "name": "Marmot Lake",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/marmot-lake",
+    "acres": "128.00 acres",
+    "elevation": "4935 feet",
+    "county": "King",
+    "location_lat": "47.612094",
+    "location_lon": "-121.188206",
     "plants": []
   },
   {
@@ -2800,16 +2800,6 @@
     "plants": []
   },
   {
-    "name": "Mig",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mig",
-    "acres": "2.00 acres",
-    "elevation": "4673 feet",
-    "county": "King",
-    "location_lat": "47.703824",
-    "location_lon": "-121.086221",
-    "plants": []
-  },
-  {
     "name": "Merlin",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/merlin",
     "acres": "5.50 acres",
@@ -2817,6 +2807,16 @@
     "county": "King",
     "location_lat": "47.546479",
     "location_lon": "-121.394836",
+    "plants": []
+  },
+  {
+    "name": "Mig",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mig",
+    "acres": "2.00 acres",
+    "elevation": "4673 feet",
+    "county": "King",
+    "location_lat": "47.703824",
+    "location_lon": "-121.086221",
     "plants": []
   },
   {
@@ -2880,16 +2880,6 @@
     "plants": []
   },
   {
-    "name": "Mount Ferno Pothole 5",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mount-ferno-pothole-5",
-    "acres": "4.40 acres",
-    "elevation": "4396 feet",
-    "county": "King",
-    "location_lat": "47.764397",
-    "location_lon": "-121.23711",
-    "plants": []
-  },
-  {
     "name": "Mossback",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mossback",
     "acres": "0.90 acres",
@@ -2897,6 +2887,16 @@
     "county": "King",
     "location_lat": "47.62671",
     "location_lon": "-121.45923",
+    "plants": []
+  },
+  {
+    "name": "Mount Ferno Pothole 5",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mount-ferno-pothole-5",
+    "acres": "4.40 acres",
+    "elevation": "4396 feet",
+    "county": "King",
+    "location_lat": "47.764397",
+    "location_lon": "-121.23711",
     "plants": []
   },
   {
@@ -2970,16 +2970,6 @@
     "plants": []
   },
   {
-    "name": "Nadeau",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/nadeau",
-    "acres": "20.50 acres",
-    "elevation": "3726 feet",
-    "county": "King",
-    "location_lat": "47.548614",
-    "location_lon": "-121.652311",
-    "plants": []
-  },
-  {
     "name": "Myrtle - Little",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/myrtle-little",
     "acres": "2.30 acres",
@@ -2987,6 +2977,16 @@
     "county": "King",
     "location_lat": "47.559186",
     "location_lon": "-121.378328",
+    "plants": []
+  },
+  {
+    "name": "Nadeau",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/nadeau",
+    "acres": "20.50 acres",
+    "elevation": "3726 feet",
+    "county": "King",
+    "location_lat": "47.548614",
+    "location_lon": "-121.652311",
     "plants": []
   },
   {
@@ -3040,16 +3040,6 @@
     "plants": []
   },
   {
-    "name": "Pear Pothole",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/pear-pothole",
-    "acres": "1.40 acres",
-    "elevation": "4230 feet",
-    "county": "King",
-    "location_lat": "47.563477",
-    "location_lon": "-121.355482",
-    "plants": []
-  },
-  {
     "name": "Overcoat",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/overcoat",
     "acres": "11.40 acres",
@@ -3070,13 +3060,13 @@
     "plants": []
   },
   {
-    "name": "Philippa",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/philippa",
-    "acres": "121.60 acres",
-    "elevation": "3350 feet",
+    "name": "Pear Pothole",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/pear-pothole",
+    "acres": "1.40 acres",
+    "elevation": "4230 feet",
     "county": "King",
-    "location_lat": "47.610263",
-    "location_lon": "-121.620167",
+    "location_lat": "47.563477",
+    "location_lon": "-121.355482",
     "plants": []
   },
   {
@@ -3087,6 +3077,16 @@
     "county": "King",
     "location_lat": "47.668818",
     "location_lon": "-121.15349",
+    "plants": []
+  },
+  {
+    "name": "Philippa",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/philippa",
+    "acres": "121.60 acres",
+    "elevation": "3350 feet",
+    "county": "King",
+    "location_lat": "47.610263",
+    "location_lon": "-121.620167",
     "plants": []
   },
   {
@@ -3120,16 +3120,6 @@
     "plants": []
   },
   {
-    "name": "Purvis",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/purvis",
-    "acres": "6.90 acres",
-    "elevation": "5313 feet",
-    "county": "King",
-    "location_lat": "47.627731",
-    "location_lon": "-121.346616",
-    "plants": []
-  },
-  {
     "name": "Pumpkinseed",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/pumpkinseed",
     "acres": "1.20 acres",
@@ -3137,6 +3127,16 @@
     "county": "King",
     "location_lat": "47.531689",
     "location_lon": "-121.44435",
+    "plants": []
+  },
+  {
+    "name": "Purvis",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/purvis",
+    "acres": "6.90 acres",
+    "elevation": "5313 feet",
+    "county": "King",
+    "location_lat": "47.627731",
+    "location_lon": "-121.346616",
     "plants": []
   },
   {
@@ -3180,16 +3180,6 @@
     "plants": []
   },
   {
-    "name": "Rockdale Lake",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rockdale-lake",
-    "acres": "2.80 acres",
-    "elevation": "3548 feet",
-    "county": "King",
-    "location_lat": "47.389713",
-    "location_lon": "-121.430084",
-    "plants": []
-  },
-  {
     "name": "Rock (King County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rock-king1",
     "acres": "23.10 acres",
@@ -3207,6 +3197,16 @@
     "county": "King",
     "location_lat": "47.661466",
     "location_lon": "-121.206785",
+    "plants": []
+  },
+  {
+    "name": "Rockdale Lake",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rockdale-lake",
+    "acres": "2.80 acres",
+    "elevation": "3548 feet",
+    "county": "King",
+    "location_lat": "47.389713",
+    "location_lon": "-121.430084",
     "plants": []
   },
   {
@@ -3260,16 +3260,6 @@
     "plants": []
   },
   {
-    "name": "Snoqualmie Lk Potholes - Lower",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/snoqualmie-lk-potholes-lower",
-    "acres": "5.70 acres",
-    "elevation": "3427 feet",
-    "county": "King",
-    "location_lat": "47.559201",
-    "location_lon": "-121.403551",
-    "plants": []
-  },
-  {
     "name": "Snoqualmie Lake",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/snoqualmie-lake",
     "acres": "123.60 acres",
@@ -3287,6 +3277,16 @@
     "county": "King",
     "location_lat": "47.559752",
     "location_lon": "-121.398753",
+    "plants": []
+  },
+  {
+    "name": "Snoqualmie Lk Potholes - Lower",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/snoqualmie-lk-potholes-lower",
+    "acres": "5.70 acres",
+    "elevation": "3427 feet",
+    "county": "King",
+    "location_lat": "47.559201",
+    "location_lon": "-121.403551",
     "plants": []
   },
   {
@@ -3350,16 +3350,6 @@
     "plants": []
   },
   {
-    "name": "Surprise Lake (King County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/surprise-lake",
-    "acres": "22.60 acres",
-    "elevation": "4512 feet",
-    "county": "King",
-    "location_lat": "47.66798",
-    "location_lon": "-121.140727",
-    "plants": []
-  },
-  {
     "name": "T'ahl (Tahl)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/tahl-tahl",
     "acres": "4.10 acres",
@@ -3370,13 +3360,13 @@
     "plants": []
   },
   {
-    "name": "Talapus",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/talapus",
-    "acres": "17.40 acres",
-    "elevation": "3264 feet",
+    "name": "Surprise Lake (King County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/surprise-lake",
+    "acres": "22.60 acres",
+    "elevation": "4512 feet",
     "county": "King",
-    "location_lat": "47.415077",
-    "location_lon": "-121.518327",
+    "location_lat": "47.66798",
+    "location_lon": "-121.140727",
     "plants": []
   },
   {
@@ -3390,13 +3380,13 @@
     "plants": []
   },
   {
-    "name": "Tank - North",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/tank-north",
-    "acres": "2.20 acres",
-    "elevation": "5799 feet",
+    "name": "Talapus",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/talapus",
+    "acres": "17.40 acres",
+    "elevation": "3264 feet",
     "county": "King",
-    "location_lat": "47.565868",
-    "location_lon": "-121.26502",
+    "location_lat": "47.415077",
+    "location_lon": "-121.518327",
     "plants": []
   },
   {
@@ -3407,6 +3397,16 @@
     "county": "King",
     "location_lat": "47.561426",
     "location_lon": "-121.26385",
+    "plants": []
+  },
+  {
+    "name": "Tank - North",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/tank-north",
+    "acres": "2.20 acres",
+    "elevation": "5799 feet",
+    "county": "King",
+    "location_lat": "47.565868",
+    "location_lon": "-121.26502",
     "plants": []
   },
   {
@@ -3570,16 +3570,6 @@
     "plants": []
   },
   {
-    "name": "View Lake",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/view",
-    "acres": "2.20 acres",
-    "elevation": "5269 feet",
-    "county": "King",
-    "location_lat": "47.590632",
-    "location_lon": "-121.283448",
-    "plants": []
-  },
-  {
     "name": "Upper Loch Katrine",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/upper-loch-katrine",
     "acres": "23.40 acres",
@@ -3587,6 +3577,16 @@
     "county": "King",
     "location_lat": "47.62092",
     "location_lon": "-121.602158",
+    "plants": []
+  },
+  {
+    "name": "View Lake",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/view",
+    "acres": "2.20 acres",
+    "elevation": "5269 feet",
+    "county": "King",
+    "location_lat": "47.590632",
+    "location_lon": "-121.283448",
     "plants": []
   },
   {
@@ -3890,16 +3890,6 @@
     "plants": []
   },
   {
-    "name": "Kendall Peak - Lower",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/kendall-peak-lower",
-    "acres": "1.90 acres",
-    "elevation": "4382 feet",
-    "county": "Kittitas",
-    "location_lat": "47.429905",
-    "location_lon": "-121.381975",
-    "plants": []
-  },
-  {
     "name": "Kendall Peak - Middle",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/kendall-peak-middle",
     "acres": "3.70 acres",
@@ -3907,16 +3897,6 @@
     "county": "Kittitas",
     "location_lat": "47.432184",
     "location_lon": "-121.380256",
-    "plants": []
-  },
-  {
-    "name": "Laura",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/laura",
-    "acres": "3.20 acres",
-    "elevation": "4370 feet",
-    "county": "Kittitas",
-    "location_lat": "47.397542",
-    "location_lon": "-121.343837",
     "plants": []
   },
   {
@@ -3930,6 +3910,26 @@
     "plants": []
   },
   {
+    "name": "Kendall Peak - Lower",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/kendall-peak-lower",
+    "acres": "1.90 acres",
+    "elevation": "4382 feet",
+    "county": "Kittitas",
+    "location_lat": "47.429905",
+    "location_lon": "-121.381975",
+    "plants": []
+  },
+  {
+    "name": "Laura",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/laura",
+    "acres": "3.20 acres",
+    "elevation": "4370 feet",
+    "county": "Kittitas",
+    "location_lat": "47.397542",
+    "location_lon": "-121.343837",
+    "plants": []
+  },
+  {
     "name": "Lila",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lila",
     "acres": "2.80 acres",
@@ -3937,26 +3937,6 @@
     "county": "Kittitas",
     "location_lat": "47.431699",
     "location_lon": "-121.324946",
-    "plants": []
-  },
-  {
-    "name": "Lillian",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lillian",
-    "acres": "12.50 acres",
-    "elevation": "4784 feet",
-    "county": "Kittitas",
-    "location_lat": "47.400701",
-    "location_lon": "-121.340309",
-    "plants": []
-  },
-  {
-    "name": "Margaret",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/margaret",
-    "acres": "4.10 acres",
-    "elevation": "4789 feet",
-    "county": "Kittitas",
-    "location_lat": "47.381085",
-    "location_lon": "-121.335476",
     "plants": []
   },
   {
@@ -3970,6 +3950,16 @@
     "plants": []
   },
   {
+    "name": "Lillian",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lillian",
+    "acres": "12.50 acres",
+    "elevation": "4784 feet",
+    "county": "Kittitas",
+    "location_lat": "47.400701",
+    "location_lon": "-121.340309",
+    "plants": []
+  },
+  {
     "name": "Milk Lake",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/milk-lake",
     "acres": "2.90 acres",
@@ -3980,6 +3970,16 @@
     "plants": []
   },
   {
+    "name": "Margaret",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/margaret",
+    "acres": "4.10 acres",
+    "elevation": "4789 feet",
+    "county": "Kittitas",
+    "location_lat": "47.381085",
+    "location_lon": "-121.335476",
+    "plants": []
+  },
+  {
     "name": "Mirror (Kittitas County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mirror-kittitas",
     "acres": "28.30 acres",
@@ -3987,6 +3987,16 @@
     "county": "Kittitas",
     "location_lat": "47.34583",
     "location_lon": "-121.439429",
+    "plants": []
+  },
+  {
+    "name": "N'Most (Two Little - North)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/nmost-two-little-north",
+    "acres": "0.70 acres",
+    "elevation": "4191 feet",
+    "county": "Kittitas",
+    "location_lat": "46.977213",
+    "location_lon": "-121.009058",
     "plants": []
   },
   {
@@ -4010,13 +4020,13 @@
     "plants": []
   },
   {
-    "name": "N'Most (Two Little - North)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/nmost-two-little-north",
-    "acres": "0.70 acres",
-    "elevation": "4191 feet",
+    "name": "Park - Upper",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/park-upper",
+    "acres": "10.30 acres",
+    "elevation": "4709 feet",
     "county": "Kittitas",
-    "location_lat": "46.977213",
-    "location_lon": "-121.009058",
+    "location_lat": "47.449126",
+    "location_lon": "-121.298946",
     "plants": []
   },
   {
@@ -4027,16 +4037,6 @@
     "county": "Kittitas",
     "location_lat": "47.448234",
     "location_lon": "-121.291352",
-    "plants": []
-  },
-  {
-    "name": "Park - Upper",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/park-upper",
-    "acres": "10.30 acres",
-    "elevation": "4709 feet",
-    "county": "Kittitas",
-    "location_lat": "47.449126",
-    "location_lon": "-121.298946",
     "plants": []
   },
   {
@@ -4180,16 +4180,6 @@
     "plants": []
   },
   {
-    "name": "Shovel",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/shovel",
-    "acres": "34.40 acres",
-    "elevation": "4143 feet",
-    "county": "Kittitas",
-    "location_lat": "47.53831",
-    "location_lon": "-121.202894",
-    "plants": []
-  },
-  {
     "name": "Spectacle Lake",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/spectacle-lake",
     "acres": "77.80 acres",
@@ -4197,6 +4187,16 @@
     "county": "Kittitas",
     "location_lat": "47.461903",
     "location_lon": "-121.280689",
+    "plants": []
+  },
+  {
+    "name": "Shovel",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/shovel",
+    "acres": "34.40 acres",
+    "elevation": "4143 feet",
+    "county": "Kittitas",
+    "location_lat": "47.53831",
+    "location_lon": "-121.202894",
     "plants": []
   },
   {
@@ -4300,16 +4300,6 @@
     "plants": []
   },
   {
-    "name": "Tinkham Peak",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/tinkham-peak",
-    "acres": "0.10 acres",
-    "elevation": "4590 feet",
-    "county": "Kittitas",
-    "location_lat": "47.349874",
-    "location_lon": "-121.450465",
-    "plants": []
-  },
-  {
     "name": "Tinkham Peak Pot",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/tinkham-peak-pot",
     "acres": "0.90 acres",
@@ -4317,6 +4307,16 @@
     "county": "Kittitas",
     "location_lat": "47.350401",
     "location_lon": "-121.449952",
+    "plants": []
+  },
+  {
+    "name": "Tinkham Peak",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/tinkham-peak",
+    "acres": "0.10 acres",
+    "elevation": "4590 feet",
+    "county": "Kittitas",
+    "location_lat": "47.349874",
+    "location_lon": "-121.450465",
     "plants": []
   },
   {
@@ -4400,16 +4400,6 @@
     "plants": []
   },
   {
-    "name": "Bertha May Lake (Lewis County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bertha-may-lake",
-    "acres": "19.20 acres",
-    "elevation": "4059 feet",
-    "county": "Lewis",
-    "location_lat": "46.69847",
-    "location_lon": "-121.936355",
-    "plants": []
-  },
-  {
     "name": "Beusch Lake",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/beusch-lake",
     "acres": "",
@@ -4417,6 +4407,16 @@
     "county": "Lewis",
     "location_lat": "46.693763",
     "location_lon": "-121.396606",
+    "plants": []
+  },
+  {
+    "name": "Bertha May Lake (Lewis County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bertha-may-lake",
+    "acres": "19.20 acres",
+    "elevation": "4059 feet",
+    "county": "Lewis",
+    "location_lat": "46.69847",
+    "location_lon": "-121.936355",
     "plants": []
   },
   {
@@ -4460,16 +4460,6 @@
     "plants": []
   },
   {
-    "name": "Chambers Lake",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/chambers-lake",
-    "acres": "10.80 acres",
-    "elevation": "4442 feet",
-    "county": "Lewis",
-    "location_lat": "46.466595",
-    "location_lon": "-121.534791",
-    "plants": []
-  },
-  {
     "name": "Bluff Lake",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bluff",
     "acres": "3.30 acres",
@@ -4480,13 +4470,13 @@
     "plants": []
   },
   {
-    "name": "Coyote Lake",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/coyote",
-    "acres": "3.50 acres",
-    "elevation": "5148 feet",
+    "name": "Chambers Lake",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/chambers-lake",
+    "acres": "10.80 acres",
+    "elevation": "4442 feet",
     "county": "Lewis",
-    "location_lat": "46.612655",
-    "location_lon": "-121.497149",
+    "location_lat": "46.466595",
+    "location_lon": "-121.534791",
     "plants": []
   },
   {
@@ -4497,6 +4487,16 @@
     "county": "Lewis",
     "location_lat": "46.68804",
     "location_lon": "-121.890534",
+    "plants": []
+  },
+  {
+    "name": "Coyote Lake",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/coyote",
+    "acres": "3.50 acres",
+    "elevation": "5148 feet",
+    "county": "Lewis",
+    "location_lat": "46.612655",
+    "location_lon": "-121.497149",
     "plants": []
   },
   {
@@ -4580,16 +4580,6 @@
     "plants": []
   },
   {
-    "name": "Greenwood",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/greenwood",
-    "acres": "5.90 acres",
-    "elevation": "4465 feet",
-    "county": "Lewis",
-    "location_lat": "46.658701",
-    "location_lon": "-121.908596",
-    "plants": []
-  },
-  {
     "name": "Granite Lake (Lewis County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/granite-lake",
     "acres": "26.70 acres",
@@ -4597,6 +4587,16 @@
     "county": "Lewis",
     "location_lat": "46.696858",
     "location_lon": "-121.926074",
+    "plants": []
+  },
+  {
+    "name": "Greenwood",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/greenwood",
+    "acres": "5.90 acres",
+    "elevation": "4465 feet",
+    "county": "Lewis",
+    "location_lat": "46.658701",
+    "location_lon": "-121.908596",
     "plants": []
   },
   {
@@ -4740,16 +4740,6 @@
     "plants": []
   },
   {
-    "name": "Snow Lake (Lewis County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/snow",
-    "acres": "7.60 acres",
-    "elevation": "4939 feet",
-    "county": "Lewis",
-    "location_lat": "46.723318",
-    "location_lon": "-121.401974",
-    "plants": []
-  },
-  {
     "name": "Spud Lake",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/spud",
     "acres": "2.20 acres",
@@ -4757,6 +4747,16 @@
     "county": "Lewis",
     "location_lat": "46.664007",
     "location_lon": "-122.478912",
+    "plants": []
+  },
+  {
+    "name": "Snow Lake (Lewis County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/snow",
+    "acres": "7.60 acres",
+    "elevation": "4939 feet",
+    "county": "Lewis",
+    "location_lat": "46.723318",
+    "location_lon": "-121.401974",
     "plants": []
   },
   {
@@ -4780,16 +4780,6 @@
     "plants": []
   },
   {
-    "name": "Unnamed - L7066",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/unnamed-l7066",
-    "acres": "1.90 acres",
-    "elevation": "3127 feet",
-    "county": "Lewis",
-    "location_lat": "46.679898",
-    "location_lon": "-122.473661",
-    "plants": []
-  },
-  {
     "name": "Unnamed - L8455",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/unnamed-l8455",
     "acres": "3.20 acres",
@@ -4797,6 +4787,16 @@
     "county": "Lewis",
     "location_lat": "46.681417",
     "location_lon": "-122.456127",
+    "plants": []
+  },
+  {
+    "name": "Unnamed - L7066",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/unnamed-l7066",
+    "acres": "1.90 acres",
+    "elevation": "3127 feet",
+    "county": "Lewis",
+    "location_lat": "46.679898",
+    "location_lon": "-122.473661",
     "plants": []
   },
   {
@@ -4820,16 +4820,6 @@
     "plants": []
   },
   {
-    "name": "Watch Lake (Lewis County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/watch",
-    "acres": "14.70 acres",
-    "elevation": "3563 feet",
-    "county": "Lewis",
-    "location_lat": "46.573738",
-    "location_lon": "-121.974776",
-    "plants": []
-  },
-  {
     "name": "West Fork Lake (Lewis County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/west-fork-janelle-lake",
     "acres": "5.90 acres",
@@ -4837,6 +4827,16 @@
     "county": "Lewis",
     "location_lat": "46.658288",
     "location_lon": "-122.32132",
+    "plants": []
+  },
+  {
+    "name": "Watch Lake (Lewis County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/watch",
+    "acres": "14.70 acres",
+    "elevation": "3563 feet",
+    "county": "Lewis",
+    "location_lat": "46.573738",
+    "location_lon": "-121.974776",
     "plants": []
   },
   {
@@ -5240,13 +5240,13 @@
     "plants": []
   },
   {
-    "name": "Martin - Lower",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/martin-lower",
-    "acres": "6.00 acres",
-    "elevation": "6744 feet",
+    "name": "Meadow",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/meadow",
+    "acres": "2.30 acres",
+    "elevation": "6388 feet",
     "county": "Okanogan",
-    "location_lat": "48.189721",
-    "location_lon": "-120.334929",
+    "location_lat": "48.857498",
+    "location_lon": "-120.119546",
     "plants": []
   },
   {
@@ -5257,16 +5257,6 @@
     "county": "Okanogan",
     "location_lat": "48.988026",
     "location_lon": "-119.206914",
-    "plants": []
-  },
-  {
-    "name": "Meadow",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/meadow",
-    "acres": "2.30 acres",
-    "elevation": "6388 feet",
-    "county": "Okanogan",
-    "location_lat": "48.857498",
-    "location_lon": "-120.119546",
     "plants": []
   },
   {
@@ -5340,16 +5330,6 @@
     "plants": []
   },
   {
-    "name": "Rampart",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rampart",
-    "acres": "8.20 acres",
-    "elevation": "6907 feet",
-    "county": "Okanogan",
-    "location_lat": "48.821968",
-    "location_lon": "-120.446381",
-    "plants": []
-  },
-  {
     "name": "Rock Lake 1",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rock-lake-1",
     "acres": "4.50 acres",
@@ -5357,6 +5337,16 @@
     "county": "Okanogan",
     "location_lat": "48.456684",
     "location_lon": "-119.791986",
+    "plants": []
+  },
+  {
+    "name": "Rampart",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rampart",
+    "acres": "8.20 acres",
+    "elevation": "6907 feet",
+    "county": "Okanogan",
+    "location_lat": "48.821968",
+    "location_lon": "-120.446381",
     "plants": []
   },
   {
@@ -5387,6 +5377,16 @@
     "county": "Okanogan",
     "location_lat": "48.470841",
     "location_lon": "-120.517377",
+    "plants": []
+  },
+  {
+    "name": "Martin - Lower",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/martin-lower",
+    "acres": "6.00 acres",
+    "elevation": "6744 feet",
+    "county": "Okanogan",
+    "location_lat": "48.189721",
+    "location_lon": "-120.334929",
     "plants": []
   },
   {
@@ -5460,16 +5460,6 @@
     "plants": []
   },
   {
-    "name": "South",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/south",
-    "acres": "2.20 acres",
-    "elevation": "6171 feet",
-    "county": "Okanogan",
-    "location_lat": "48.42762",
-    "location_lon": "-120.637862",
-    "plants": []
-  },
-  {
     "name": "Snowshoe - West",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/snowshoe-west",
     "acres": "2.70 acres",
@@ -5477,6 +5467,16 @@
     "county": "Okanogan",
     "location_lat": "48.313484",
     "location_lon": "-120.47363",
+    "plants": []
+  },
+  {
+    "name": "South",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/south",
+    "acres": "2.20 acres",
+    "elevation": "6171 feet",
+    "county": "Okanogan",
+    "location_lat": "48.42762",
+    "location_lon": "-120.637862",
     "plants": []
   },
   {
@@ -5500,16 +5500,6 @@
     "plants": []
   },
   {
-    "name": "Sunrise",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/sunrise",
-    "acres": "8.80 acres",
-    "elevation": "7233 feet",
-    "county": "Okanogan",
-    "location_lat": "48.160095",
-    "location_lon": "-120.354506",
-    "plants": []
-  },
-  {
     "name": "Summit Lake (Okanogan County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/summit-lake-okanogan",
     "acres": "16.10 acres",
@@ -5517,6 +5507,16 @@
     "county": "Okanogan",
     "location_lat": "48.886022",
     "location_lon": "-119.34055",
+    "plants": []
+  },
+  {
+    "name": "Sunrise",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/sunrise",
+    "acres": "8.80 acres",
+    "elevation": "7233 feet",
+    "county": "Okanogan",
+    "location_lat": "48.160095",
+    "location_lon": "-120.354506",
     "plants": []
   },
   {
@@ -5710,16 +5710,6 @@
     "plants": []
   },
   {
-    "name": "Goat",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/goat",
-    "acres": "7.70 acres",
-    "elevation": "4347 feet",
-    "county": "Pierce",
-    "location_lat": "46.793311",
-    "location_lon": "-121.924495",
-    "plants": []
-  },
-  {
     "name": "George",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/george",
     "acres": "1.60 acres",
@@ -5727,6 +5717,16 @@
     "county": "Pierce",
     "location_lat": "47.048763",
     "location_lon": "-121.491015",
+    "plants": []
+  },
+  {
+    "name": "Goat",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/goat",
+    "acres": "7.70 acres",
+    "elevation": "4347 feet",
+    "county": "Pierce",
+    "location_lat": "46.793311",
+    "location_lon": "-121.924495",
     "plants": []
   },
   {
@@ -5790,16 +5790,6 @@
     "plants": []
   },
   {
-    "name": "Jane 4",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/jane-4",
-    "acres": "0.30 acres",
-    "elevation": "4946 feet",
-    "county": "Pierce",
-    "location_lat": "47.002485",
-    "location_lon": "-121.646937",
-    "plants": []
-  },
-  {
     "name": "Lily Lake (Pierce County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lily-pierce",
     "acres": "9.10 acres",
@@ -5807,6 +5797,16 @@
     "county": "Pierce",
     "location_lat": "47.041996",
     "location_lon": "-121.815256",
+    "plants": []
+  },
+  {
+    "name": "Jane 4",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/jane-4",
+    "acres": "0.30 acres",
+    "elevation": "4946 feet",
+    "county": "Pierce",
+    "location_lat": "47.002485",
+    "location_lon": "-121.646937",
     "plants": []
   },
   {
@@ -5840,16 +5840,6 @@
     "plants": []
   },
   {
-    "name": "No See 'em",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/no-see-em",
-    "acres": "1.50 acres",
-    "elevation": "4347 feet",
-    "county": "Pierce",
-    "location_lat": "47.020345",
-    "location_lon": "-121.906048",
-    "plants": []
-  },
-  {
     "name": "Lyle",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lyle",
     "acres": "7.80 acres",
@@ -5860,13 +5850,13 @@
     "plants": []
   },
   {
-    "name": "No See 'em Pot",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/no-see-em-pot",
-    "acres": "0.60 acres",
-    "elevation": "5186 feet",
+    "name": "No See 'em",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/no-see-em",
+    "acres": "1.50 acres",
+    "elevation": "4347 feet",
     "county": "Pierce",
-    "location_lat": "47.016461",
-    "location_lon": "-121.911433",
+    "location_lat": "47.020345",
+    "location_lon": "-121.906048",
     "plants": []
   },
   {
@@ -5877,16 +5867,6 @@
     "county": "Pierce",
     "location_lat": "47.044642",
     "location_lon": "-121.86927",
-    "plants": []
-  },
-  {
-    "name": "Surprise Lake (Pierce County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/surprise-pierce",
-    "acres": "8.30 acres",
-    "elevation": "4412 feet",
-    "county": "Pierce",
-    "location_lat": "47.02332",
-    "location_lon": "-121.860883",
     "plants": []
   },
   {
@@ -5920,16 +5900,6 @@
     "plants": []
   },
   {
-    "name": "Bald",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bald",
-    "acres": "2.80 acres",
-    "elevation": "3780 feet",
-    "county": "Skagit",
-    "location_lat": "48.526528",
-    "location_lon": "-121.559133",
-    "plants": []
-  },
-  {
     "name": "Arrowhead",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/arrowhead",
     "acres": "10.50 acres",
@@ -5937,6 +5907,16 @@
     "county": "Skagit",
     "location_lat": "48.432548",
     "location_lon": "-121.290053",
+    "plants": []
+  },
+  {
+    "name": "Bald",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bald",
+    "acres": "2.80 acres",
+    "elevation": "3780 feet",
+    "county": "Skagit",
+    "location_lat": "48.526528",
+    "location_lon": "-121.559133",
     "plants": []
   },
   {
@@ -5970,6 +5950,16 @@
     "plants": []
   },
   {
+    "name": "No See 'em Pot",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/no-see-em-pot",
+    "acres": "0.60 acres",
+    "elevation": "5186 feet",
+    "county": "Pierce",
+    "location_lat": "47.016461",
+    "location_lon": "-121.911433",
+    "plants": []
+  },
+  {
     "name": "Buller",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/buller",
     "acres": "1.90 acres",
@@ -5990,6 +5980,16 @@
     "plants": []
   },
   {
+    "name": "Surprise Lake (Pierce County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/surprise-pierce",
+    "acres": "8.30 acres",
+    "elevation": "4412 feet",
+    "county": "Pierce",
+    "location_lat": "47.02332",
+    "location_lon": "-121.860883",
+    "plants": []
+  },
+  {
     "name": "Clear (Skagit County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/clear-skagit",
     "acres": "17.40 acres",
@@ -6000,16 +6000,6 @@
     "plants": []
   },
   {
-    "name": "Cyclone",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/cyclone",
-    "acres": "54.80 acres",
-    "elevation": "5354 feet",
-    "county": "Skagit",
-    "location_lat": "48.415457",
-    "location_lon": "-121.258732",
-    "plants": []
-  },
-  {
     "name": "Cub",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/cub",
     "acres": "10.10 acres",
@@ -6017,6 +6007,16 @@
     "county": "Skagit",
     "location_lat": "48.305635",
     "location_lon": "-121.091229",
+    "plants": []
+  },
+  {
+    "name": "Cyclone",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/cyclone",
+    "acres": "54.80 acres",
+    "elevation": "5354 feet",
+    "county": "Skagit",
+    "location_lat": "48.415457",
+    "location_lon": "-121.258732",
     "plants": []
   },
   {
@@ -6040,16 +6040,6 @@
     "plants": []
   },
   {
-    "name": "Enjar",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/enjar",
-    "acres": "12.40 acres",
-    "elevation": "4325 feet",
-    "county": "Skagit",
-    "location_lat": "48.424219",
-    "location_lon": "-121.302429",
-    "plants": []
-  },
-  {
     "name": "Edgar",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/edgar",
     "acres": "2.90 acres",
@@ -6057,6 +6047,16 @@
     "county": "Skagit",
     "location_lat": "48.624791",
     "location_lon": "-121.594787",
+    "plants": []
+  },
+  {
+    "name": "Enjar",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/enjar",
+    "acres": "12.40 acres",
+    "elevation": "4325 feet",
+    "county": "Skagit",
+    "location_lat": "48.424219",
+    "location_lon": "-121.302429",
     "plants": []
   },
   {
@@ -6180,16 +6180,6 @@
     "plants": []
   },
   {
-    "name": "Heart",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/heart",
-    "acres": "14.10 acres",
-    "elevation": "4052 feet",
-    "county": "Skagit",
-    "location_lat": "48.643586",
-    "location_lon": "-121.928175",
-    "plants": []
-  },
-  {
     "name": "Hawkins",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hawkins",
     "acres": "2.10 acres",
@@ -6207,6 +6197,16 @@
     "county": "Skagit",
     "location_lat": "48.495611",
     "location_lon": "-121.188723",
+    "plants": []
+  },
+  {
+    "name": "Heart",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/heart",
+    "acres": "14.10 acres",
+    "elevation": "4052 feet",
+    "county": "Skagit",
+    "location_lat": "48.643586",
+    "location_lon": "-121.928175",
     "plants": []
   },
   {
@@ -6290,16 +6290,6 @@
     "plants": []
   },
   {
-    "name": "Kitling",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/kitling",
-    "acres": "1.50 acres",
-    "elevation": "5794 feet",
-    "county": "Skagit",
-    "location_lat": "48.5977",
-    "location_lon": "-120.858997",
-    "plants": []
-  },
-  {
     "name": "Josephine - Upper",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/josephine-upper",
     "acres": "2.60 acres",
@@ -6320,6 +6310,16 @@
     "plants": []
   },
   {
+    "name": "Kitling",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/kitling",
+    "acres": "1.50 acres",
+    "elevation": "5794 feet",
+    "county": "Skagit",
+    "location_lat": "48.5977",
+    "location_lon": "-120.858997",
+    "plants": []
+  },
+  {
     "name": "La Rush",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/la-rush",
     "acres": "3.30 acres",
@@ -6330,16 +6330,6 @@
     "plants": []
   },
   {
-    "name": "Long Gone",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/long-gone",
-    "acres": "9.80 acres",
-    "elevation": "4946 feet",
-    "county": "Skagit",
-    "location_lat": "48.382222",
-    "location_lon": "-121.129601",
-    "plants": []
-  },
-  {
     "name": "Lewis",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lewis",
     "acres": "10.60 acres",
@@ -6347,6 +6337,16 @@
     "county": "Skagit",
     "location_lat": "48.513576",
     "location_lon": "-120.784168",
+    "plants": []
+  },
+  {
+    "name": "Long Gone",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/long-gone",
+    "acres": "9.80 acres",
+    "elevation": "4946 feet",
+    "county": "Skagit",
+    "location_lat": "48.382222",
+    "location_lon": "-121.129601",
     "plants": []
   },
   {
@@ -6370,16 +6370,6 @@
     "plants": []
   },
   {
-    "name": "McGinnis Pot",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mcginnis-pot",
-    "acres": "1.10 acres",
-    "elevation": "4622 feet",
-    "county": "Skagit",
-    "location_lat": "48.635471",
-    "location_lon": "-121.930729",
-    "plants": []
-  },
-  {
     "name": "McGinnis",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mcginnis",
     "acres": "6.30 acres",
@@ -6390,13 +6380,13 @@
     "plants": []
   },
   {
-    "name": "Monogram",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/monogram",
-    "acres": "28.70 acres",
-    "elevation": "4877 feet",
+    "name": "McGinnis Pot",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mcginnis-pot",
+    "acres": "1.10 acres",
+    "elevation": "4622 feet",
     "county": "Skagit",
-    "location_lat": "48.556917",
-    "location_lon": "-121.280465",
+    "location_lat": "48.635471",
+    "location_lon": "-121.930729",
     "plants": []
   },
   {
@@ -6407,6 +6397,16 @@
     "county": "Skagit",
     "location_lat": "48.320949",
     "location_lon": "-121.814782",
+    "plants": []
+  },
+  {
+    "name": "Monogram",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/monogram",
+    "acres": "28.70 acres",
+    "elevation": "4877 feet",
+    "county": "Skagit",
+    "location_lat": "48.556917",
+    "location_lon": "-121.280465",
     "plants": []
   },
   {
@@ -6460,16 +6460,6 @@
     "plants": []
   },
   {
-    "name": "Splendor",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/splendor",
-    "acres": "2.70 acres",
-    "elevation": "4587 feet",
-    "county": "Skagit",
-    "location_lat": "48.549659",
-    "location_lon": "-121.558541",
-    "plants": []
-  },
-  {
     "name": "Sonny Boy 2",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/sonny-boy-2",
     "acres": "2.50 acres",
@@ -6477,6 +6467,16 @@
     "county": "Skagit",
     "location_lat": "48.409733",
     "location_lon": "-121.164839",
+    "plants": []
+  },
+  {
+    "name": "Splendor",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/splendor",
+    "acres": "2.70 acres",
+    "elevation": "4587 feet",
+    "county": "Skagit",
+    "location_lat": "48.549659",
+    "location_lon": "-121.558541",
     "plants": []
   },
   {
@@ -6520,6 +6520,16 @@
     "plants": []
   },
   {
+    "name": "Tupso",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/tupso",
+    "acres": "3.70 acres",
+    "elevation": "4513 feet",
+    "county": "Skagit",
+    "location_lat": "48.390946",
+    "location_lon": "-121.461423",
+    "plants": []
+  },
+  {
     "name": "Thunder 1",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/thunder-1",
     "acres": "0.70 acres",
@@ -6550,16 +6560,6 @@
     "plants": []
   },
   {
-    "name": "Tupso",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/tupso",
-    "acres": "3.70 acres",
-    "elevation": "4513 feet",
-    "county": "Skagit",
-    "location_lat": "48.390946",
-    "location_lon": "-121.461423",
-    "plants": []
-  },
-  {
     "name": "Unnamed ID3117",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/unnamed-id3117",
     "acres": "0.90 acres",
@@ -6580,16 +6580,6 @@
     "plants": []
   },
   {
-    "name": "Whale",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/whale",
-    "acres": "45.00 acres",
-    "elevation": "4559 feet",
-    "county": "Skagit",
-    "location_lat": "48.446676",
-    "location_lon": "-121.291677",
-    "plants": []
-  },
-  {
     "name": "Wagner",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/wagner",
     "acres": "1.60 acres",
@@ -6600,13 +6590,13 @@
     "plants": []
   },
   {
-    "name": "Wing",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/wing",
-    "acres": "13.60 acres",
-    "elevation": "6909 feet",
+    "name": "Whale",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/whale",
+    "acres": "45.00 acres",
+    "elevation": "4559 feet",
     "county": "Skagit",
-    "location_lat": "48.517609",
-    "location_lon": "-120.80618",
+    "location_lat": "48.446676",
+    "location_lon": "-121.291677",
     "plants": []
   },
   {
@@ -6630,6 +6620,16 @@
     "plants": []
   },
   {
+    "name": "Wing",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/wing",
+    "acres": "13.60 acres",
+    "elevation": "6909 feet",
+    "county": "Skagit",
+    "location_lat": "48.517609",
+    "location_lon": "-120.80618",
+    "plants": []
+  },
+  {
     "name": "Bear Lake (Skamania County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bear-skamania",
     "acres": "8.00 acres",
@@ -6637,16 +6637,6 @@
     "county": "Skamania",
     "location_lat": "46.019308",
     "location_lon": "-121.78936",
-    "plants": []
-  },
-  {
-    "name": "Bernice Lake (Skamania County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bernice",
-    "acres": "1.60 acres",
-    "elevation": "5185 feet",
-    "county": "Skamania",
-    "location_lat": "46.206605",
-    "location_lon": "-121.591988",
     "plants": []
   },
   {
@@ -6660,16 +6650,6 @@
     "plants": []
   },
   {
-    "name": "Blue Lake Big (Skamania County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/blue-skamania1",
-    "acres": "11.80 acres",
-    "elevation": "4628 feet",
-    "county": "Skamania",
-    "location_lat": "45.984383",
-    "location_lon": "-121.797779",
-    "plants": []
-  },
-  {
     "name": "Blue Lake (Skamania County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/blue-skamania3",
     "acres": "12.90 acres",
@@ -6677,6 +6657,26 @@
     "county": "Skamania",
     "location_lat": "46.240613",
     "location_lon": "-121.861766",
+    "plants": []
+  },
+  {
+    "name": "Bernice Lake (Skamania County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bernice",
+    "acres": "1.60 acres",
+    "elevation": "5185 feet",
+    "county": "Skamania",
+    "location_lat": "46.206605",
+    "location_lon": "-121.591988",
+    "plants": []
+  },
+  {
+    "name": "Blue Lake Big (Skamania County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/blue-skamania1",
+    "acres": "11.80 acres",
+    "elevation": "4628 feet",
+    "county": "Skamania",
+    "location_lat": "45.984383",
+    "location_lon": "-121.797779",
     "plants": []
   },
   {
@@ -6710,26 +6710,6 @@
     "plants": []
   },
   {
-    "name": "Clear Lake (Skamania County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/clear-skamania",
-    "acres": "10.80 acres",
-    "elevation": "4944 feet",
-    "county": "Skamania",
-    "location_lat": "46.023109",
-    "location_lon": "-121.782603",
-    "plants": []
-  },
-  {
-    "name": "Council Lake (Skamania County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/council-lake",
-    "acres": "43.70 acres",
-    "elevation": "4225 feet",
-    "county": "Skamania",
-    "location_lat": "46.266702",
-    "location_lon": "-121.629467",
-    "plants": []
-  },
-  {
     "name": "Comcomly Lake (Skamania County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/comcomly",
     "acres": "3.00 acres",
@@ -6740,6 +6720,16 @@
     "plants": []
   },
   {
+    "name": "Clear Lake (Skamania County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/clear-skamania",
+    "acres": "10.80 acres",
+    "elevation": "4944 feet",
+    "county": "Skamania",
+    "location_lat": "46.023109",
+    "location_lon": "-121.782603",
+    "plants": []
+  },
+  {
     "name": "Cultus Lake (Skamania County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/cultus-skamania",
     "acres": "2.70 acres",
@@ -6747,6 +6737,16 @@
     "county": "Skamania",
     "location_lat": "46.02944",
     "location_lon": "-121.773182",
+    "plants": []
+  },
+  {
+    "name": "Council Lake (Skamania County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/council-lake",
+    "acres": "43.70 acres",
+    "elevation": "4225 feet",
+    "county": "Skamania",
+    "location_lat": "46.266702",
+    "location_lon": "-121.629467",
     "plants": []
   },
   {
@@ -6790,16 +6790,6 @@
     "plants": []
   },
   {
-    "name": "Eunice Lake (Skamania County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/eunice",
-    "acres": "4.80 acres",
-    "elevation": "4316 feet",
-    "county": "Skamania",
-    "location_lat": "46.00508",
-    "location_lon": "-121.824783",
-    "plants": []
-  },
-  {
     "name": "Elk Lake (Skamania County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/elk-skamania-1",
     "acres": "12.50 acres",
@@ -6820,6 +6810,16 @@
     "plants": []
   },
   {
+    "name": "Eunice Lake (Skamania County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/eunice",
+    "acres": "4.80 acres",
+    "elevation": "4316 feet",
+    "county": "Skamania",
+    "location_lat": "46.00508",
+    "location_lon": "-121.824783",
+    "plants": []
+  },
+  {
     "name": "Fish Lake Little (Skamania County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/fish-little",
     "acres": "3.60 acres",
@@ -6830,8 +6830,8 @@
     "plants": []
   },
   {
-    "name": "Forlorn Lakes 2",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/forlorn-lakes-2",
+    "name": "Forlorn Lakes 1",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/forlorn-lakes-1",
     "acres": "",
     "elevation": "",
     "county": "Skamania",
@@ -6840,8 +6840,8 @@
     "plants": []
   },
   {
-    "name": "Forlorn Lakes 1",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/forlorn-lakes-1",
+    "name": "Forlorn Lakes 2",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/forlorn-lakes-2",
     "acres": "",
     "elevation": "",
     "county": "Skamania",
@@ -6910,16 +6910,6 @@
     "plants": []
   },
   {
-    "name": "Hidden Lakes 2 (Skamania County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hidden-2",
-    "acres": "3.80 acres",
-    "elevation": "4066 feet",
-    "county": "Skamania",
-    "location_lat": "46.048301",
-    "location_lon": "-121.736619",
-    "plants": []
-  },
-  {
     "name": "Hidden Lakes 1 (Skamania County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hidden-1",
     "acres": "9.20 acres",
@@ -6930,6 +6920,16 @@
     "plants": []
   },
   {
+    "name": "Hidden Lakes 2 (Skamania County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hidden-2",
+    "acres": "3.80 acres",
+    "elevation": "4066 feet",
+    "county": "Skamania",
+    "location_lat": "46.048301",
+    "location_lon": "-121.736619",
+    "plants": []
+  },
+  {
     "name": "Hidden Lakes 3 (Skamania County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hidden-3",
     "acres": "2.30 acres",
@@ -6937,6 +6937,16 @@
     "county": "Skamania",
     "location_lat": "46.046998",
     "location_lon": "-121.733229",
+    "plants": []
+  },
+  {
+    "name": "Intermittent Lake",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/intermittent-lake",
+    "acres": "2.40 acres",
+    "elevation": "3857 feet",
+    "county": "Skamania",
+    "location_lat": "45.94091",
+    "location_lon": "-121.788183",
     "plants": []
   },
   {
@@ -6957,16 +6967,6 @@
     "county": "Skamania",
     "location_lat": "46.199081",
     "location_lon": "-121.587759",
-    "plants": []
-  },
-  {
-    "name": "Intermittent Lake",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/intermittent-lake",
-    "acres": "2.40 acres",
-    "elevation": "3857 feet",
-    "county": "Skamania",
-    "location_lat": "45.94091",
-    "location_lon": "-121.788183",
     "plants": []
   },
   {
@@ -7160,16 +7160,6 @@
     "plants": []
   },
   {
-    "name": "Takhlakh Lake (Skamania County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/takhlakh-lake",
-    "acres": "32.60 acres",
-    "elevation": "4389 feet",
-    "county": "Skamania",
-    "location_lat": "46.278152",
-    "location_lon": "-121.596481",
-    "plants": []
-  },
-  {
     "name": "Surprise Lake (Skamania County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/surprise-16",
     "acres": "2.00 acres",
@@ -7180,13 +7170,13 @@
     "plants": []
   },
   {
-    "name": "Thomas Lake (Skamania County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/thomas",
-    "acres": "11.00 acres",
-    "elevation": "4304 feet",
+    "name": "Takhlakh Lake (Skamania County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/takhlakh-lake",
+    "acres": "32.60 acres",
+    "elevation": "4389 feet",
     "county": "Skamania",
-    "location_lat": "46.002985",
-    "location_lon": "-121.82933",
+    "location_lat": "46.278152",
+    "location_lon": "-121.596481",
     "plants": []
   },
   {
@@ -7197,6 +7187,16 @@
     "county": "Skamania",
     "location_lat": "45.988149",
     "location_lon": "-121.792008",
+    "plants": []
+  },
+  {
+    "name": "Thomas Lake (Skamania County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/thomas",
+    "acres": "11.00 acres",
+    "elevation": "4304 feet",
+    "county": "Skamania",
+    "location_lat": "46.002985",
+    "location_lon": "-121.82933",
     "plants": []
   },
   {
@@ -7220,16 +7220,6 @@
     "plants": []
   },
   {
-    "name": "Umtux Lake (Skamania County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/umtux-1",
-    "acres": "1.40 acres",
-    "elevation": "4826 feet",
-    "county": "Skamania",
-    "location_lat": "45.990511",
-    "location_lon": "-121.804227",
-    "plants": []
-  },
-  {
     "name": "Venus Lake",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/venus-upper",
     "acres": "21.90 acres",
@@ -7237,6 +7227,16 @@
     "county": "Skamania",
     "location_lat": "46.341542",
     "location_lon": "-122.153142",
+    "plants": []
+  },
+  {
+    "name": "Umtux Lake (Skamania County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/umtux-1",
+    "acres": "1.40 acres",
+    "elevation": "4826 feet",
+    "county": "Skamania",
+    "location_lat": "45.990511",
+    "location_lon": "-121.804227",
     "plants": []
   },
   {
@@ -7290,16 +7290,6 @@
     "plants": []
   },
   {
-    "name": "Bath Pot 1",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bath-pot-1",
-    "acres": "0.90 acres",
-    "elevation": "5634 feet",
-    "county": "Snohomish",
-    "location_lat": "48.248745",
-    "location_lon": "-121.079558",
-    "plants": []
-  },
-  {
     "name": "Bath - Lower",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bath-lower",
     "acres": "8.40 acres",
@@ -7307,6 +7297,16 @@
     "county": "Snohomish",
     "location_lat": "48.243365",
     "location_lon": "-121.083826",
+    "plants": []
+  },
+  {
+    "name": "Bath Pot 1",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bath-pot-1",
+    "acres": "0.90 acres",
+    "elevation": "5634 feet",
+    "county": "Snohomish",
+    "location_lat": "48.248745",
+    "location_lon": "-121.079558",
     "plants": []
   },
   {
@@ -7370,16 +7370,6 @@
     "plants": []
   },
   {
-    "name": "Blanca",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/blanca",
-    "acres": "160.10 acres",
-    "elevation": "3976 feet",
-    "county": "Snohomish",
-    "location_lat": "47.940573",
-    "location_lon": "-121.34106",
-    "plants": []
-  },
-  {
     "name": "Beaver Plant",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/beaver-plant",
     "acres": "3.40 acres",
@@ -7387,6 +7377,16 @@
     "county": "Snohomish",
     "location_lat": "48.030986",
     "location_lon": "-121.712913",
+    "plants": []
+  },
+  {
+    "name": "Blanca",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/blanca",
+    "acres": "160.10 acres",
+    "elevation": "3976 feet",
+    "county": "Snohomish",
+    "location_lat": "47.940573",
+    "location_lon": "-121.34106",
     "plants": []
   },
   {
@@ -7430,16 +7430,6 @@
     "plants": []
   },
   {
-    "name": "Bowser",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bowser",
-    "acres": "1.20 acres",
-    "elevation": "4875 feet",
-    "county": "Snohomish",
-    "location_lat": "47.9727",
-    "location_lon": "-121.259695",
-    "plants": []
-  },
-  {
     "name": "Box Mtn - Lower",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/box-mtn-lower",
     "acres": "23.30 acres",
@@ -7447,6 +7437,16 @@
     "county": "Snohomish",
     "location_lat": "48.224075",
     "location_lon": "-121.215524",
+    "plants": []
+  },
+  {
+    "name": "Bowser",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bowser",
+    "acres": "1.20 acres",
+    "elevation": "4875 feet",
+    "county": "Snohomish",
+    "location_lat": "47.9727",
+    "location_lon": "-121.259695",
     "plants": []
   },
   {
@@ -7470,16 +7470,6 @@
     "plants": []
   },
   {
-    "name": "Cadet",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/cadet",
-    "acres": "1.80 acres",
-    "elevation": "5558 feet",
-    "county": "Snohomish",
-    "location_lat": "48.021942",
-    "location_lon": "-121.332455",
-    "plants": []
-  },
-  {
     "name": "Camp Lake (Snohomish County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/camp",
     "acres": "10.40 acres",
@@ -7487,6 +7477,16 @@
     "county": "Snohomish",
     "location_lat": "48.112124",
     "location_lon": "-121.225868",
+    "plants": []
+  },
+  {
+    "name": "Cadet",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/cadet",
+    "acres": "1.80 acres",
+    "elevation": "5558 feet",
+    "county": "Snohomish",
+    "location_lat": "48.021942",
+    "location_lon": "-121.332455",
     "plants": []
   },
   {
@@ -7530,16 +7530,6 @@
     "plants": []
   },
   {
-    "name": "Coal Lake",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/coal-lake",
-    "acres": "6.60 acres",
-    "elevation": "3384 feet",
-    "county": "Snohomish",
-    "location_lat": "48.112306",
-    "location_lon": "-121.516638",
-    "plants": []
-  },
-  {
     "name": "Coney (Snohomish County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/coney-snohomish",
     "acres": "2.90 acres",
@@ -7547,6 +7537,16 @@
     "county": "Snohomish",
     "location_lat": "47.991504",
     "location_lon": "-121.251338",
+    "plants": []
+  },
+  {
+    "name": "Coal Lake",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/coal-lake",
+    "acres": "6.60 acres",
+    "elevation": "3384 feet",
+    "county": "Snohomish",
+    "location_lat": "48.112306",
+    "location_lon": "-121.516638",
     "plants": []
   },
   {
@@ -7570,16 +7570,6 @@
     "plants": []
   },
   {
-    "name": "Cup",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/cup",
-    "acres": "10.60 acres",
-    "elevation": "4715 feet",
-    "county": "Snohomish",
-    "location_lat": "47.826317",
-    "location_lon": "-121.141114",
-    "plants": []
-  },
-  {
     "name": "Deer Creek Pot 1",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/deer-creek-pot-1",
     "acres": "0.90 acres",
@@ -7587,6 +7577,16 @@
     "county": "Snohomish",
     "location_lat": "47.855037",
     "location_lon": "-121.54974",
+    "plants": []
+  },
+  {
+    "name": "Cup",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/cup",
+    "acres": "10.60 acres",
+    "elevation": "4715 feet",
+    "county": "Snohomish",
+    "location_lat": "47.826317",
+    "location_lon": "-121.141114",
     "plants": []
   },
   {
@@ -7680,16 +7680,6 @@
     "plants": []
   },
   {
-    "name": "Duffey 1",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/duffey-1",
-    "acres": "1.90 acres",
-    "elevation": "2980 feet",
-    "county": "Snohomish",
-    "location_lat": "47.800309",
-    "location_lon": "-121.687035",
-    "plants": []
-  },
-  {
     "name": "Duffey 2",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/duffey-2",
     "acres": "3.30 acres",
@@ -7697,6 +7687,16 @@
     "county": "Snohomish",
     "location_lat": "47.796274",
     "location_lon": "-121.688713",
+    "plants": []
+  },
+  {
+    "name": "Duffey 1",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/duffey-1",
+    "acres": "1.90 acres",
+    "elevation": "2980 feet",
+    "county": "Snohomish",
+    "location_lat": "47.800309",
+    "location_lon": "-121.687035",
     "plants": []
   },
   {
@@ -7800,16 +7800,6 @@
     "plants": []
   },
   {
-    "name": "Fortune Ponds 2",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/fortune-ponds-2",
-    "acres": "0.90 acres",
-    "elevation": "4678 feet",
-    "county": "Snohomish",
-    "location_lat": "47.886282",
-    "location_lon": "-121.184009",
-    "plants": []
-  },
-  {
     "name": "Fourth Of July (Snohomish County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/fourth-of-july",
     "acres": "1.30 acres",
@@ -7817,6 +7807,16 @@
     "county": "Snohomish",
     "location_lat": "47.806546",
     "location_lon": "-121.390759",
+    "plants": []
+  },
+  {
+    "name": "Fortune Ponds 2",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/fortune-ponds-2",
+    "acres": "0.90 acres",
+    "elevation": "4678 feet",
+    "county": "Snohomish",
+    "location_lat": "47.886282",
+    "location_lon": "-121.184009",
     "plants": []
   },
   {
@@ -7840,16 +7840,6 @@
     "plants": []
   },
   {
-    "name": "Grouse (Mud)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/grouse-mud",
-    "acres": "2.20 acres",
-    "elevation": "4720 feet",
-    "county": "Snohomish",
-    "location_lat": "47.821673",
-    "location_lon": "-121.125543",
-    "plants": []
-  },
-  {
     "name": "Goblin",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/goblin",
     "acres": "32.80 acres",
@@ -7857,6 +7847,16 @@
     "county": "Snohomish",
     "location_lat": "47.965821",
     "location_lon": "-121.317994",
+    "plants": []
+  },
+  {
+    "name": "Grouse (Mud)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/grouse-mud",
+    "acres": "2.20 acres",
+    "elevation": "4720 feet",
+    "county": "Snohomish",
+    "location_lat": "47.821673",
+    "location_lon": "-121.125543",
     "plants": []
   },
   {
@@ -7940,16 +7940,6 @@
     "plants": []
   },
   {
-    "name": "Indigo",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/indigo",
-    "acres": "20.20 acres",
-    "elevation": "4786 feet",
-    "county": "Snohomish",
-    "location_lat": "48.220536",
-    "location_lon": "-121.313431",
-    "plants": []
-  },
-  {
     "name": "Independence",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/independence",
     "acres": "6.10 acres",
@@ -7960,13 +7950,13 @@
     "plants": []
   },
   {
-    "name": "Isabel",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/isabel",
-    "acres": "167.60 acres",
-    "elevation": "2851 feet",
+    "name": "Indigo",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/indigo",
+    "acres": "20.20 acres",
+    "elevation": "4786 feet",
     "county": "Snohomish",
-    "location_lat": "47.870826",
-    "location_lon": "-121.590008",
+    "location_lat": "48.220536",
+    "location_lon": "-121.313431",
     "plants": []
   },
   {
@@ -7977,6 +7967,16 @@
     "county": "Snohomish",
     "location_lat": "48.043895",
     "location_lon": "-121.752761",
+    "plants": []
+  },
+  {
+    "name": "Isabel",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/isabel",
+    "acres": "167.60 acres",
+    "elevation": "2851 feet",
+    "county": "Snohomish",
+    "location_lat": "47.870826",
+    "location_lon": "-121.590008",
     "plants": []
   },
   {
@@ -8040,16 +8040,6 @@
     "plants": []
   },
   {
-    "name": "Lime Twist",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lime-twist",
-    "acres": "4.70 acres",
-    "elevation": "5109 feet",
-    "county": "Snohomish",
-    "location_lat": "48.22528",
-    "location_lon": "-121.244904",
-    "plants": []
-  },
-  {
     "name": "Lost (Snohomish County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lost-snohomish",
     "acres": "1.50 acres",
@@ -8057,6 +8047,16 @@
     "county": "Snohomish",
     "location_lat": "47.806252",
     "location_lon": "-121.624633",
+    "plants": []
+  },
+  {
+    "name": "Lime Twist",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/lime-twist",
+    "acres": "4.70 acres",
+    "elevation": "5109 feet",
+    "county": "Snohomish",
+    "location_lat": "48.22528",
+    "location_lon": "-121.244904",
     "plants": []
   },
   {
@@ -8170,6 +8170,16 @@
     "plants": []
   },
   {
+    "name": "Pass",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/pass",
+    "acres": "3.10 acres",
+    "elevation": "3706 feet",
+    "county": "Snohomish",
+    "location_lat": "48.119748",
+    "location_lon": "-121.514906",
+    "plants": []
+  },
+  {
     "name": "Palisade",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/palisade",
     "acres": "5.20 acres",
@@ -8187,16 +8197,6 @@
     "county": "Snohomish",
     "location_lat": "47.879287",
     "location_lon": "-121.171111",
-    "plants": []
-  },
-  {
-    "name": "Pass",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/pass",
-    "acres": "3.10 acres",
-    "elevation": "3706 feet",
-    "county": "Snohomish",
-    "location_lat": "48.119748",
-    "location_lon": "-121.514906",
     "plants": []
   },
   {
@@ -8240,16 +8240,6 @@
     "plants": []
   },
   {
-    "name": "Round",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/round",
-    "acres": "16.50 acres",
-    "elevation": "5054 feet",
-    "county": "Snohomish",
-    "location_lat": "48.121718",
-    "location_lon": "-121.309881",
-    "plants": []
-  },
-  {
     "name": "Rose",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/rose",
     "acres": "1.40 acres",
@@ -8267,6 +8257,16 @@
     "county": "Snohomish",
     "location_lat": "48.071427",
     "location_lon": "-121.263442",
+    "plants": []
+  },
+  {
+    "name": "Round",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/round",
+    "acres": "16.50 acres",
+    "elevation": "5054 feet",
+    "county": "Snohomish",
+    "location_lat": "48.121718",
+    "location_lon": "-121.309881",
     "plants": []
   },
   {
@@ -8290,6 +8290,16 @@
     "plants": []
   },
   {
+    "name": "Serene",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/serene",
+    "acres": "49.90 acres",
+    "elevation": "2525 feet",
+    "county": "Snohomish",
+    "location_lat": "47.781821",
+    "location_lon": "-121.570379",
+    "plants": []
+  },
+  {
     "name": "Scrabble",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/scrabble",
     "acres": "1.70 acres",
@@ -8307,16 +8317,6 @@
     "county": "Snohomish",
     "location_lat": "48.039056",
     "location_lon": "-121.768077",
-    "plants": []
-  },
-  {
-    "name": "Serene",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/serene",
-    "acres": "49.90 acres",
-    "elevation": "2525 feet",
-    "county": "Snohomish",
-    "location_lat": "47.781821",
-    "location_lon": "-121.570379",
     "plants": []
   },
   {
@@ -8440,16 +8440,6 @@
     "plants": []
   },
   {
-    "name": "Twin - Lower (Snohomish County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/twin-lower-snohomish",
-    "acres": "23.30 acres",
-    "elevation": "4624 feet",
-    "county": "Snohomish",
-    "location_lat": "47.949446",
-    "location_lon": "-121.377239",
-    "plants": []
-  },
-  {
     "name": "Triad",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/triad",
     "acres": "12.50 acres",
@@ -8470,13 +8460,13 @@
     "plants": []
   },
   {
-    "name": "Twin - Upper (Snohomish County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/twin-upper-snohomish",
-    "acres": "19.70 acres",
-    "elevation": "5547 feet",
+    "name": "Twin - Lower (Snohomish County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/twin-lower-snohomish",
+    "acres": "23.30 acres",
+    "elevation": "4624 feet",
     "county": "Snohomish",
-    "location_lat": "48.207539",
-    "location_lon": "-121.199232",
+    "location_lat": "47.949446",
+    "location_lon": "-121.377239",
     "plants": []
   },
   {
@@ -8487,6 +8477,16 @@
     "county": "Snohomish",
     "location_lat": "48.130127",
     "location_lon": "-121.529232",
+    "plants": []
+  },
+  {
+    "name": "Twin - Upper (Snohomish County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/twin-upper-snohomish",
+    "acres": "19.70 acres",
+    "elevation": "5547 feet",
+    "county": "Snohomish",
+    "location_lat": "48.207539",
+    "location_lon": "-121.199232",
     "plants": []
   },
   {
@@ -8560,16 +8560,6 @@
     "plants": []
   },
   {
-    "name": "Little Twin Lake",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/little-twin-lake-stevens",
-    "acres": "33.00 acres",
-    "elevation": "3728 feet",
-    "county": "Stevens",
-    "location_lat": "48.572653",
-    "location_lon": "-117.642592",
-    "plants": []
-  },
-  {
     "name": "Black Lake (Stevens County)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/black-lake-stevens",
     "acres": "69.10 acres",
@@ -8580,13 +8570,13 @@
     "plants": []
   },
   {
-    "name": "Anderson 1",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/anderson-1",
-    "acres": "4.30 acres",
-    "elevation": "4443 feet",
-    "county": "Whatcom",
-    "location_lat": "48.659798",
-    "location_lon": "-121.595146",
+    "name": "Little Twin Lake",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/little-twin-lake-stevens",
+    "acres": "33.00 acres",
+    "elevation": "3728 feet",
+    "county": "Stevens",
+    "location_lat": "48.572653",
+    "location_lon": "-117.642592",
     "plants": []
   },
   {
@@ -8640,26 +8630,6 @@
     "plants": []
   },
   {
-    "name": "Berdeen - Lower",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/berdeen-lower",
-    "acres": "7.30 acres",
-    "elevation": "4473 feet",
-    "county": "Whatcom",
-    "location_lat": "48.706932",
-    "location_lon": "-121.477572",
-    "plants": []
-  },
-  {
-    "name": "Berdeen - Upper",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/berdeen-upper",
-    "acres": "9.20 acres",
-    "elevation": "5067 feet",
-    "county": "Whatcom",
-    "location_lat": "48.725722",
-    "location_lon": "-121.470262",
-    "plants": []
-  },
-  {
     "name": "Bearpaw Mtn",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/bearpaw-mtn",
     "acres": "5.90 acres",
@@ -8670,6 +8640,16 @@
     "plants": []
   },
   {
+    "name": "Berdeen - Lower",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/berdeen-lower",
+    "acres": "7.30 acres",
+    "elevation": "4473 feet",
+    "county": "Whatcom",
+    "location_lat": "48.706932",
+    "location_lon": "-121.477572",
+    "plants": []
+  },
+  {
     "name": "Berdeen",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/berdeen",
     "acres": "125.60 acres",
@@ -8677,6 +8657,16 @@
     "county": "Whatcom",
     "location_lat": "48.71593",
     "location_lon": "-121.464573",
+    "plants": []
+  },
+  {
+    "name": "Berdeen - Upper",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/berdeen-upper",
+    "acres": "9.20 acres",
+    "elevation": "5067 feet",
+    "county": "Whatcom",
+    "location_lat": "48.725722",
+    "location_lon": "-121.470262",
     "plants": []
   },
   {
@@ -8720,6 +8710,16 @@
     "plants": []
   },
   {
+    "name": "Anderson 1",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/anderson-1",
+    "acres": "4.30 acres",
+    "elevation": "4443 feet",
+    "county": "Whatcom",
+    "location_lat": "48.659798",
+    "location_lon": "-121.595146",
+    "plants": []
+  },
+  {
     "name": "Diobsud - Middle",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/diobsud-middle",
     "acres": "3.80 acres",
@@ -8750,16 +8750,6 @@
     "plants": []
   },
   {
-    "name": "Elbow",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/elbow",
-    "acres": "4.90 acres",
-    "elevation": "3382 feet",
-    "county": "Whatcom",
-    "location_lat": "48.709997",
-    "location_lon": "-121.914935",
-    "plants": []
-  },
-  {
     "name": "Firn",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/firn",
     "acres": "4.50 acres",
@@ -8777,6 +8767,16 @@
     "county": "Whatcom",
     "location_lat": "48.926145",
     "location_lon": "-120.904201",
+    "plants": []
+  },
+  {
+    "name": "Elbow",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/elbow",
+    "acres": "4.90 acres",
+    "elevation": "3382 feet",
+    "county": "Whatcom",
+    "location_lat": "48.709997",
+    "location_lon": "-121.914935",
     "plants": []
   },
   {
@@ -8830,16 +8830,6 @@
     "plants": []
   },
   {
-    "name": "Hozomeen (HM-2)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hozomeen-hm-2",
-    "acres": "97.30 acres",
-    "elevation": "2827 feet",
-    "county": "Whatcom",
-    "location_lat": "48.959828",
-    "location_lon": "-121.036569",
-    "plants": []
-  },
-  {
     "name": "Iceberg",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/iceberg",
     "acres": "36.50 acres",
@@ -8860,6 +8850,16 @@
     "plants": []
   },
   {
+    "name": "Hozomeen (HM-2)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/hozomeen-hm-2",
+    "acres": "97.30 acres",
+    "elevation": "2827 feet",
+    "county": "Whatcom",
+    "location_lat": "48.959828",
+    "location_lon": "-121.036569",
+    "plants": []
+  },
+  {
     "name": "Jerry No. 2",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/jerry-no.-2",
     "acres": "1.10 acres",
@@ -8870,16 +8870,6 @@
     "plants": []
   },
   {
-    "name": "Jerry No. 3",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/jerry-no.-3",
-    "acres": "27.10 acres",
-    "elevation": "5934 feet",
-    "county": "Whatcom",
-    "location_lat": "48.755677",
-    "location_lon": "-120.924967",
-    "plants": []
-  },
-  {
     "name": "Joker",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/joker",
     "acres": "3.00 acres",
@@ -8887,6 +8877,16 @@
     "county": "Whatcom",
     "location_lat": "48.954821",
     "location_lon": "-120.889793",
+    "plants": []
+  },
+  {
+    "name": "Jerry No. 3",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/jerry-no.-3",
+    "acres": "27.10 acres",
+    "elevation": "5934 feet",
+    "county": "Whatcom",
+    "location_lat": "48.755677",
+    "location_lon": "-120.924967",
     "plants": []
   },
   {
@@ -8910,16 +8910,6 @@
     "plants": []
   },
   {
-    "name": "Maiden",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/maiden",
-    "acres": "18.30 acres",
-    "elevation": "3923 feet",
-    "county": "Whatcom",
-    "location_lat": "48.799895",
-    "location_lon": "-121.664967",
-    "plants": []
-  },
-  {
     "name": "Mazama",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mazama",
     "acres": "1.60 acres",
@@ -8940,6 +8930,16 @@
     "plants": []
   },
   {
+    "name": "Maiden",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/maiden",
+    "acres": "18.30 acres",
+    "elevation": "3923 feet",
+    "county": "Whatcom",
+    "location_lat": "48.799895",
+    "location_lon": "-121.664967",
+    "plants": []
+  },
+  {
     "name": "Pocket",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/pocket",
     "acres": "2.70 acres",
@@ -8947,16 +8947,6 @@
     "county": "Whatcom",
     "location_lat": "48.711935",
     "location_lon": "-121.843833",
-    "plants": []
-  },
-  {
-    "name": "Pocket No. 1",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/pocket-no.-1",
-    "acres": "4.90 acres",
-    "elevation": "4515 feet",
-    "county": "Whatcom",
-    "location_lat": "48.985594",
-    "location_lon": "-121.532349",
     "plants": []
   },
   {
@@ -8977,6 +8967,16 @@
     "county": "Whatcom",
     "location_lat": "48.669567",
     "location_lon": "-121.392416",
+    "plants": []
+  },
+  {
+    "name": "Pocket No. 1",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/pocket-no.-1",
+    "acres": "4.90 acres",
+    "elevation": "4515 feet",
+    "county": "Whatcom",
+    "location_lat": "48.985594",
+    "location_lon": "-121.532349",
     "plants": []
   },
   {
@@ -9010,16 +9010,6 @@
     "plants": []
   },
   {
-    "name": "Shuksan",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/shuksan",
-    "acres": "29.00 acres",
-    "elevation": "3698 feet",
-    "county": "Whatcom",
-    "location_lat": "48.773767",
-    "location_lon": "-121.573469",
-    "plants": []
-  },
-  {
     "name": "Shuksan Pot - Large",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/shuksan-pot-large",
     "acres": "2.50 acres",
@@ -9030,13 +9020,13 @@
     "plants": []
   },
   {
-    "name": "Skymo - Upper",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/skymo-upper",
-    "acres": "0.60 acres",
-    "elevation": "5282 feet",
+    "name": "Shuksan",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/shuksan",
+    "acres": "29.00 acres",
+    "elevation": "3698 feet",
     "county": "Whatcom",
-    "location_lat": "48.833582",
-    "location_lon": "-121.10575",
+    "location_lat": "48.773767",
+    "location_lon": "-121.573469",
     "plants": []
   },
   {
@@ -9050,13 +9040,13 @@
     "plants": []
   },
   {
-    "name": "Sourdough",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/sourdough",
-    "acres": "26.60 acres",
-    "elevation": "4617 feet",
+    "name": "Skymo - Upper",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/skymo-upper",
+    "acres": "0.60 acres",
+    "elevation": "5282 feet",
     "county": "Whatcom",
-    "location_lat": "48.759094",
-    "location_lon": "-121.124668",
+    "location_lat": "48.833582",
+    "location_lon": "-121.10575",
     "plants": []
   },
   {
@@ -9067,6 +9057,16 @@
     "county": "Whatcom",
     "location_lat": "48.813148",
     "location_lon": "-121.657646",
+    "plants": []
+  },
+  {
+    "name": "Sourdough",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/sourdough",
+    "acres": "26.60 acres",
+    "elevation": "4617 feet",
+    "county": "Whatcom",
+    "location_lat": "48.759094",
+    "location_lon": "-121.124668",
     "plants": []
   },
   {
@@ -9170,16 +9170,6 @@
     "plants": []
   },
   {
-    "name": "Watson Pot",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/watson-pot",
-    "acres": "1.80 acres",
-    "elevation": "4332 feet",
-    "county": "Whatcom",
-    "location_lat": "48.669677",
-    "location_lon": "-121.582656",
-    "plants": []
-  },
-  {
     "name": "Willow",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/willow",
     "acres": "15.20 acres",
@@ -9187,6 +9177,16 @@
     "county": "Whatcom",
     "location_lat": "48.943701",
     "location_lon": "-121.005234",
+    "plants": []
+  },
+  {
+    "name": "Watson Pot",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/watson-pot",
+    "acres": "1.80 acres",
+    "elevation": "4332 feet",
+    "county": "Whatcom",
+    "location_lat": "48.669677",
+    "location_lon": "-121.582656",
     "plants": []
   },
   {
@@ -9310,16 +9310,6 @@
     "plants": []
   },
   {
-    "name": "Blue (Yakima County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/blue-yakima",
-    "acres": "3.30 acres",
-    "elevation": "6228 feet",
-    "county": "Yakima",
-    "location_lat": "46.552283",
-    "location_lon": "-121.202296",
-    "plants": []
-  },
-  {
     "name": "Blankenship Pot 26",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/blankenship-pot-26",
     "acres": "1.70 acres",
@@ -9327,6 +9317,16 @@
     "county": "Yakima",
     "location_lat": "46.719922",
     "location_lon": "-121.316893",
+    "plants": []
+  },
+  {
+    "name": "Blue (Yakima County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/blue-yakima",
+    "acres": "3.30 acres",
+    "elevation": "6228 feet",
+    "county": "Yakima",
+    "location_lat": "46.552283",
+    "location_lon": "-121.202296",
     "plants": []
   },
   {
@@ -9570,16 +9570,6 @@
     "plants": []
   },
   {
-    "name": "Long Lake (Yakima County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/long-yakima",
-    "acres": "1.70 acres",
-    "elevation": "4319 feet",
-    "county": "Yakima",
-    "location_lat": "46.622328",
-    "location_lon": "-121.064138",
-    "plants": []
-  },
-  {
     "name": "Long John",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/long-john",
     "acres": "2.50 acres",
@@ -9587,6 +9577,16 @@
     "county": "Yakima",
     "location_lat": "46.697813",
     "location_lon": "-121.368317",
+    "plants": []
+  },
+  {
+    "name": "Long Lake (Yakima County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/long-yakima",
+    "acres": "1.70 acres",
+    "elevation": "4319 feet",
+    "county": "Yakima",
+    "location_lat": "46.622328",
+    "location_lon": "-121.064138",
     "plants": []
   },
   {
@@ -9610,16 +9610,6 @@
     "plants": []
   },
   {
-    "name": "Melba",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/melba",
-    "acres": "1.90 acres",
-    "elevation": "5032 feet",
-    "county": "Yakima",
-    "location_lat": "46.69188",
-    "location_lon": "-121.342929",
-    "plants": []
-  },
-  {
     "name": "Mal",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/mal",
     "acres": "0.90 acres",
@@ -9627,6 +9617,16 @@
     "county": "Yakima",
     "location_lat": "46.771227",
     "location_lon": "-121.110889",
+    "plants": []
+  },
+  {
+    "name": "Melba",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/melba",
+    "acres": "1.90 acres",
+    "elevation": "5032 feet",
+    "county": "Yakima",
+    "location_lat": "46.69188",
+    "location_lon": "-121.342929",
     "plants": []
   },
   {
@@ -9670,16 +9670,6 @@
     "plants": []
   },
   {
-    "name": "Placer",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/placer",
-    "acres": "3.10 acres",
-    "elevation": "5380 feet",
-    "county": "Yakima",
-    "location_lat": "46.904563",
-    "location_lon": "-121.481431",
-    "plants": []
-  },
-  {
     "name": "Pleasant 2 (Pleasant Valley)",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/pleasant-2-pleasant-valley",
     "acres": "0.50 acres",
@@ -9690,13 +9680,13 @@
     "plants": []
   },
   {
-    "name": "Root",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/root",
-    "acres": "4.70 acres",
-    "elevation": "5311 feet",
+    "name": "Placer",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/placer",
+    "acres": "3.10 acres",
+    "elevation": "5380 feet",
     "county": "Yakima",
-    "location_lat": "46.808645",
-    "location_lon": "-121.362728",
+    "location_lat": "46.904563",
+    "location_lon": "-121.481431",
     "plants": []
   },
   {
@@ -9717,6 +9707,16 @@
     "county": "Yakima",
     "location_lat": "46.89457",
     "location_lon": "-121.50248",
+    "plants": []
+  },
+  {
+    "name": "Root",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/root",
+    "acres": "4.70 acres",
+    "elevation": "5311 feet",
+    "county": "Yakima",
+    "location_lat": "46.808645",
+    "location_lon": "-121.362728",
     "plants": []
   },
   {
@@ -9750,16 +9750,6 @@
     "plants": []
   },
   {
-    "name": "Surprise Lake (Yakima County)",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/surprise",
-    "acres": "7.10 acres",
-    "elevation": "5259 feet",
-    "county": "Yakima",
-    "location_lat": "46.469207",
-    "location_lon": "-121.35942",
-    "plants": []
-  },
-  {
     "name": "Swamp Lake",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/swamp-lake",
     "acres": "50.50 acres",
@@ -9767,6 +9757,16 @@
     "county": "Yakima",
     "location_lat": "46.833117",
     "location_lon": "-121.433422",
+    "plants": []
+  },
+  {
+    "name": "Surprise Lake (Yakima County)",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/surprise",
+    "acres": "7.10 acres",
+    "elevation": "5259 feet",
+    "county": "Yakima",
+    "location_lat": "46.469207",
+    "location_lon": "-121.35942",
     "plants": []
   },
   {
@@ -9790,16 +9790,6 @@
     "plants": []
   },
   {
-    "name": "Twin Sisters - Little",
-    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/twin-sisters-little",
-    "acres": "40.40 acres",
-    "elevation": "5188 feet",
-    "county": "Yakima",
-    "location_lat": "46.735167",
-    "location_lon": "-121.369921",
-    "plants": []
-  },
-  {
     "name": "Two Lakes",
     "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/two-lakes",
     "acres": "2.90 acres",
@@ -9807,6 +9797,16 @@
     "county": "Yakima",
     "location_lat": "46.786483",
     "location_lon": "-121.447198",
+    "plants": []
+  },
+  {
+    "name": "Twin Sisters - Little",
+    "url": "https://wdfw.wa.gov/fishing/locations/high-lakes/twin-sisters-little",
+    "acres": "40.40 acres",
+    "elevation": "5188 feet",
+    "county": "Yakima",
+    "location_lat": "46.735167",
+    "location_lon": "-121.369921",
     "plants": []
   },
   {
